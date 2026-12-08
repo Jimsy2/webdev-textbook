@@ -25,6 +25,7 @@ Zugang.   2025 haben weltweit mehr als die Hälfte aller Menschen Zugang zum Int
 Der Internetzugang eröffnet viele Möglichkeiten: das Versenden von E-Mails oder Nachrichten,
 Audio- und Video-Streaming, Online-Games  und eben auch das Web.
 
+
 Webbrowser
 ----------
 
@@ -52,7 +53,7 @@ Die „Braille-Ausgabezeile“ ist ein Gerät, das eine Zeile Text in Blindensch
 Seit ca 2017 werden mehr Webbrowser auf Smartphones als Webbrowser auf Computern benutzt. Achtung: das Diagramm
 zeigt den Anteil, die absolute Zahl ist gestiegen.
 
-![Anteil Desktop-Mobile-Tablet laut StatsCounter](/images/das-web-und-html/statcounter2009-2025.png)
+![Anteil Desktop-Mobile-Tablet laut StatsCounter](../images/das-web-und-html/statcounter2009-2025.png)
 
 Statistik von [StatsCounter](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide/#monthly-200901-202509)
 
@@ -60,7 +61,9 @@ Auch auf Android-Smartphones gibt es die verschiedenen Browser: Chrome, Firefox,
 ein Monopol für Safari: Es gibt zwar andere Browser, aber sie müssen alle dieselbe Software für
 die Darstellung, die "Rendering Engine" verwenden. (Stand Sommer 2025)
 
-![Browser auf Smartphones, 2010](/images/das-web-und-html/browser-am-smartphone.jpg)
+![Browser auf Smartphones, 2010](../images/das-web-und-html/browser-am-smartphone.jpg)
+
+
 
 Webseite
 --------
@@ -71,7 +74,7 @@ Eine Webseite kann – im Gegensatz zu einer Seite in einem Buch – beliebig la
 die Seite zu groß / zu lang für das Browser-Fenster, dann erscheint ein Scrollbalken
 mit dem man den Rest der Seite erreichen kann, wie in der nächsten Abbildung gezeigt.
 
-![Ein Browser zeigt eine lange Webseite an](/images/das-web-und-html/lange-seite.png)
+![Ein Browser zeigt eine lange Webseite an](../images/das-web-und-html/lange-seite.png)
 
 
 Website
@@ -82,7 +85,7 @@ dem englischen Wort Website. Eine Website besteht aus mehreren
 Webseiten, die zusammen gehören und untereinander verlinkt sind.
 Achtung: es gibt kein Wort <strike>Webside</strike>.
 
-![Vier Webseiten die zur selben website gehören](/images/das-web-und-html/website.png)
+![Vier Webseiten die zur selben website gehören](../images/das-web-und-html/website.png)
 
 
 Webseite und HTML
@@ -98,7 +101,7 @@ Developer Tools, den entsprechenden HTML Code:
 ![](/images/das-web-und-html/html-devtools.png)
 
 Webserver
----
+---------
 
 Als Webserver bezeichnet man entweder den ganzen Computer,
 oder speziell nur die Software, die eine Webseite liefert.
@@ -110,7 +113,7 @@ Betriebssystemen laufen:
 * Apache Webserver ("a patchy webserver")
 * nginx ("Engine X")
 
-![Logo der webserver Apache und nginx](/images/das-web-und-html/server.png)
+![Logo der webserver Apache und nginx](../images/das-web-und-html/server.png)
 
 
 URL
@@ -125,10 +128,11 @@ Diese URL zerfällt in 4 Teile:
 `https`  Dieser erste Teil wird als "Schema" berzeichnet. hier wird Übertragungsprotokoll HTTP in der verschlüsselten Variante (S) angegeben
 
 `www.fh-salzburg.ac.at`  der Webserver
-
+<!-- `80` Port am Server. Wenn es  Port 80 ist kann man :80 weglassen. -->
 `/studium/ct/multimediatechnology-bachelor` wird vom Webserver interpretiert, meist eine Pfad-Angabe. In diesem Fall aber nicht, da die Seite von einem Content-Management-System (TYPO3) erstellt wird.
 
 `c5164` Textmarke innerhalb des Dokuments – wird vom Browser interpretiert wenn das Dokument dargestellt wird
+
 
 §
 
@@ -139,11 +143,11 @@ Eine URL mit Parametern:
 Mit den Fragezeichen, dem kaufmännischen Und und dem Ist-Gleich-Zeichen werden hier Parameter
 an die URL angefügt.
 
-| Parameter | Wert |
+| Parameter | Wert |
 |:----------|:-----|
-| q         | schokolade |
-| ie         | utf-8 |
-| oe         | utf-8 |
+| q         | schokolade |
+| ie        | utf-8 |
+| oe        | utf-8 |
 
 
 §
@@ -166,26 +170,25 @@ findest du im Dokument [RFC 1738](https://www.w3.org/Addressing/rfc1738.txt).
 Client und Server
 -------------
 
-Die Begriffe Client   und Server  werden in einem Computernetzwerk verwendet,
-wenn zwei Computer mit unterschiedlichen Rollen miteinander Daten austauschen.
+Die Begriffe Client und Server werden in einem Computernetzwerk verwendet,
+wenn zwei Computer in unterschiedlichen Rollen miteinander Daten austauschen.
 
 * Ein Server ist ein Computer der einen bestimmten Dienst anbietet,
 * ein Client ist der „Kunde“, also der Computer der den Dienst in Anspruch nimmt.
 
 Nach diesem Prinzip funktionieren Web, E-Mail, SFTP:
 
-| Dienst | Client | Server |
+| Dienst  | Client | Server |
 |:--------|:-------|:-------|
-|Web|Webbrowser   - lädt Webseiten vom Server und stellt sie dar|Webserver  <!-- XE "Webserver" -->   – liefert auf Anfrage die Webseiten|
-|E-Mail|E-Mail Programm (nicht webmail!) – lädt E-Mails vom Server, zeigt sie an, kann neue E-Mails an einen Server schicken der sie zustellt, …|Mailserver – speichert E-Mail in verschiedenen Postfächern, leitet E- Mail weiter (an den Server der Empfänger*in)|
-|SFTP|SFTP-Client     – lädt Dateien (verlüsselt) von einem Server herunter oder auf einen Server hinauf|SFTP-Server – speichert Dateien|
+| Web     | Webbrowser – lädt Webseiten vom Server und stellt sie dar | Webserver – liefert auf Anfrage die Webseiten|
+| E-Mail  | E-Mail Programm (nicht Webmail!) – lädt E-Mails vom Server, zeigt sie an, kann neue E-Mails an einen Server schicken der sie zustellt, …|Mailserver – speichert E-Mail in verschiedenen Postfächern, leitet E-Mail weiter (an den Server der Empfänger)|
+| SFTP    | SFTP-Client – lädt Dateien (verlüsselt) von einem Server herunter oder auf einen Server hinauf | SFTP-Server – speichert Dateien|
 {: class="table table-condensed table-bordered" style="width:auto"}
 
 
-Eine Alternative Arbeitsteilung zu Client/Server ist Peer-zu-Peer. Dabei sind alle
-beteiligten Computer gleichberechtigt, es gibt keine verschiedenen Rollen. Nach diesem
-Prinzip funktionieren Datei-Tauschbörsen wie eDonkey.
-
+Eine Alternative zum Client-Server-Modell ist Peer-to-Peer (P2P). Dabei haben die 
+beteiligten Computer grundsätzlich gleichberechtigte Rollen. Nach diesem 
+Prinzip funktionieren z.B. Verbindungen via BitTorrent.
 
 HTTP
 ----
@@ -207,13 +210,21 @@ HTTP so aus (hier 9 Schritte am Beispiel der URL `https://www.fh-salzburg.ac.at/
 9.	Der Browser beendet die TCP-Verbindung
 
 
+<!--
+Die nächste Anfrage des Clients kann sich an einen anderen Server, oder wieder an 
+denselben Server richten. Die nächste Anfrage, die der Server beantwortet, kann vom selben 
+Client kommen, oder von einem anderen Client. Keiner der beiden (Client und Server) muß 
+speichern mit wem er gerade Daten ausgetauscht hat, um die nächste Anfrage 
+durchführen/beantworten zu können. Ein Protokoll mit dieser Eigenschafft nennt man 
+"zustandslos" ("stateless"). Dadurch ist es sehr einfach einen Server zu programmieren. 
+-->
 Das war ein sehr einfachs Beispiel, wie das Protokoll ablaufen kann.
 Einen tieferen Einblick in HTTP erhalten Sie im Kapitel [http](/http/).
 
 
 
 Was ist das Web - aus technischer Sicht
----------
+---------------------------------------
 
 
 Das World Wide Web ist also ein verteiltes (Client/Server) Informationssystem,
@@ -225,5 +236,3 @@ das durch folgende drei Standards definiert wird:
 
 Webbrowser und Webserver können jederzeit neu geschreiben werden, sie müssen sich nur
 an die Standards halten.
-
-
