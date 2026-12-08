@@ -89,7 +89,7 @@ Die interaktive Landkarte war eine sehr frühe Anwendung des Web: der "Xeroc Par
 
 §
 
-![Abbildung: Buchhandeln im Internet: Amazon 1995 und Amazon 2012](../../images/das-web-und-html/buchhandel.png)
+![Abbildung: Buchhandeln im Internet: Amazon 1995 und Amazon 2012](../../content/images/das-web-und-html/buchhandel.png)
 
 Bücher über das Web zu verkaufen erscheint im Nachhinein als ganz einfache Idee. Es hat den Buchmarkt
 weltweit verändert, und wird es weiter tun.  Wann werden E-Books die
@@ -98,7 +98,7 @@ wenn Amazon doch überallhin liefert?
 
 §
 
-![Abbildung: Wikipedia 2001 und 2012](../../images/das-web-und-html/wikipedia.png)
+![Abbildung: Wikipedia 2001 und 2012](../../content/images/das-web-und-html/wikipedia.png)
 
 Im Jahr 2000 war eine Enzyklopädie noch ein teures Werk, geschrieben von wenigen 
 Professionellen. 2001 wurde Wikipedia gestartet. Die Erfindung von Wikipedia hat 
@@ -107,7 +107,7 @@ verändert, wie Wissen gesammelt werden kann.
 
 §
 
-![Abbildung: Facebook 2004 und 2010](../../images/das-web-und-html/facebook.png)
+![Abbildung: Facebook 2004 und 2010](../../content/images/das-web-und-html/facebook.png)
 
 Dass ich im Web speichern kann, wer meine Freundinnen und Freunde sind, um dann mit diesen kurze „Statusmeldungen“ 
 auszutauschen – das wurde erst im 21. Jahrhundert erfunden. Durch Algorithmen, die die Aufmerksamkeit 
