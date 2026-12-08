@@ -1,4 +1,11 @@
-WebDev-Textbook
+--- 
+title: Lehrbuch Web-Development - Web Development
+index: true
+order: 0
+intro: Ein Lehrbuch für das Informatik- oder Medieninformatik-Studium.  
+---
+
+Web Development
 ===============
 
 Ein Lehrbuch für das Informatik oder Medien-Informatik Studium.
