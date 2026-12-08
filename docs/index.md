@@ -63,11 +63,11 @@ Kapitel
 -------
 
 *   [Das Web Und Html](das-web-und-html/)
-    *   [Eine Kurze Geschichte des World Wide Web](das-web-und-html/geschichte/)
-    *   [Drei Standards definieren das Web](das-web-und-html/standards/)
-    *   [BNF](das-web-und-html/bnf/)
-    *   [HTML Grundkurs](das-web-und-html/html-grundkurs/)
-    *   [Upload und Tools](das-web-und-html/upload/)
+    *   [Eine Kurze Geschichte des World Wide Web](das-web-und-html/geschichte)
+    *   [Drei Standards definieren das Web](das-web-und-html/standards)
+    *   [BNF](das-web-und-html/bnf)
+    *   [HTML Grundkurs](das-web-und-html/html-grundkurs)
+    *   [Upload und Tools](das-web-und-html/upload)
 *   [Css](css/)
     *   [Kurzvorstellung von Stylesheets](css/css-kurz/)
     *   [Syntax von CSS](css/css/)
