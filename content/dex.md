@@ -1,54 +1,130 @@
 ---
-title: Web Development
-homepage: true
+title: Eine Kurze Geschichte des World Wide Web
+order: 10
 ---
 
-Softwareentwicklung für das World Wide Web<br>
-für das Informatik- oder Medieninformatik-Studium.
+Viele moderne Erfindungen sind das Ergebnis von Teamarbeit und langen
+Planungsprozessen. Nicht so das World Wide Web: Es geht auf eine einzelne Person zurück.
+**Tim Berners-Lee**, gebürtiger Engländer und studierter Physiker, hat
+es in den Jahren 1989, 1990, 1991 als EDV-Mitarbeiter am CERN in der
+Schweiz entwickelt.
 
-Das Buch wurde ursprünglich von Brigitte Jellinek an der FH Salzburg
-zur Verwendung im Studiengang MultiMediaTechnology geschrieben. Seit
-2012 wird es unter CC-NC-SA Lizenz auf github publiziert.
+Zu dieser Zeit – Anfang der 90er Jahre – war das Internet ein rein akademisches Projekt mit
+sehr geringen Bandbreite, wie folgendes „fact sheet“ aus der Zeit
+dokumentiert:
 
-### Aufbau
+§
 
-Das Buch ist in Kapitel eingeteilt die meist einer Woche der Lehrveranstaltung
-entsprechen. Die ersten 7 Kapitel entsprechen dem Wintersemester, der Rest
-der Kapitel wird im Sommersemester behandelt.
+<plain>
+Date: Fri, 20 Mar 1992 13:50:09
+From: dekker@rare.nl (Marieke G. Dekker)
+Subject: ebone fact sheet, for your information
+....
+Ebone will operate a core backbone between London, Stockholm,
+Amsterdam, Geneva, and France (Montpellier).
 
-Das Sommersemester baut außerdem auf eine Lehrveranstaltung Einführung in relationale Datenbanken
-und Einführung Computernetzwerke auf.
 
-### Lernergebnisse
+                        Stockholm  E
+                                 /   \
+                      256 Kbps /       \ 512 Kbps
+                             /           \
+                           /               \
+                   London E                 E Amsterdam
+                          |                 |
+                          |        512 Kbps |
+                          |                 |
+                          |                 |
+                          | 256 Kbps        |
+                          |                 |
+     France (Montpellier) E-----------------E CERN
+                               256 Kbps
 
-Das Ergebnis von Teil 1 dieses Kurses sollte sein:
+Intercontinental links to the United States are provided from London,
+Stockholm and Geneva. The European links operate initially at speeds
+between 256 and 512 kilobits per second.
+</plain>
 
-- Ich kann **statische Webseiten erstellen**.
-- Ich kann beschreiben wie das Web funktioniert, dabei die **Fachwörter** Browser, Webserver, HTTP, URL, HTML, CSS, Javascript richtig verwenden.
-- Ich kann HTML, CSS und Javascript **Code erkennen und lesen**, und weiss welche Aspekte der Website von welchem Code beeinflusst werden.
-- Ich kann in HTML, CSS und einfachem JavaScript Code **Fehler suchen**, finden und beheben.
-- Ich kann Text, Links, Aufzählungen, Überschriften, Tabellen und einfache Formulare in eine Webseite einfügen.
-- Ich kann mit CSS die Schriftarten, Farben, Zeilenabstände einer Seite verändern.
-- Ich kann mit CSS Grid und Flexbox das Layout einer Webseite bestimmen.
-- Ich kenne die Problemstellung der verschiedener Ausgabegeräte mit verschiedener Auflösung und Pixeldichte. Ich verwende **Responsive Design** und CSS **Media Queries** um Webseiten so gestalten, dass sie sowohl auf Smart Phones, Laptops, als auch auf Desktop Rechnern verwendbar sind.
-- Ich kenne die **Arbeitsteilung** in einem Web-Projekt. Ich kann das von DesignerInnen und AutorInnen gelieferte Material in Webseiten einbinden, und verwende dabei die passenden Dateiformate.
-- Ich verstehe wie **Ereignisse (Events)** in Javascript verwendet werden, kann einfache User-Interaktion mit Clicks programmieren.
+§
 
-Und ganz konkrete Arbeitsergebnisse:
+Neben E-Mail und FTP wurden USEnet Newsgroups – ähnlich den heutigen
+Diskussionsforen –  als wichtigste Form des Datenaustausches verwendet, meist im
+Textmodus ohne grafische Oberfläche.
 
-- Mehrere kleine Übungsseiten
-- Eine Site mit mindestens fünf statischen Webseiten,
+![Abbildung 1: Der erste grafische Webbrowser, Tim Berners-Lee, die erste Webseite des CERN im Line mode browser](/images/das-web-und-html/berners-lee-browser.png)
 
-Die Lernergebnisse von Teil 2 sind:
+Berners-Lee definierte als Eckpunkte die technischen Standards des Web und programmierte – gemeinsam
+mit Kolleginnen und Kollegen – die erste Software. In der Abbildung oben
+ist links Tim Berners-Lee mit dem ersten grafischen Webbrowser abgebildet. Dieser
+Browser ist gemeinsam mit dem Betriebssystem NeXT verschwunden. Rechts ist ein
+Screenshot des Line Mode Browsers
+zu sehen, der die damalige Homepage des CERN anzeigt. Der Line Mode Browser
+funktionierte ohne Grafik. Links konnten mit Nummern aufgerufen werden.
 
-- Ich kann Webapplikationen bestehend aus **Frontend (Javascript) und Backend (PHP)** erstellen.
-- Ich kenne die **Schnittstelle** von Programmiersprache **zur Datenbank**, kann SQL Injections vermeiden, effiziente Abfragen durchführen, und Transaktionen verwenden.
-- Ich kenne die **REST-Prinzip** und beachte sie wenn ich meine Webapplikation plane.
-- Ich kenne das Sicherheitsproblem **Cross Site Scripting** und verwende Escaping um es in meiner Applikation zu vermeiden
-- Ich verwende **fetch** um Daten in mein Frontend zu laden.
-- Ich kann die **Qualität** einer Webseite beurteilen. Ich kann mehrere Qualitäts-Kriterien benennen und kann sie bei einem spezifischen Projekt gegeneinander abwägen.
+§
 
-## Literatur, andere Quellen
+Dieses Lehrbuch handelt hauptsächlich von der **Technik** des Web.
+Verlieren Sie dabei nicht aus den Augen, wie wichtig das Web ist, und wie sehr
+es unsere Gesellschaft schon verändert hat. Das Web ist heute überall:
 
-- [Estelle Weyl](http://estelle.github.io/)
-- [Sara Soueidan](https://www.sarasoueidan.com/blog/)
+![Abbildung 2: das Web ist überall: Auf verschiedenen Geräten, in der Bildung und am Arbeitsplatz, rund um die Welt](../images/das-web-und-html/web-on-many-devices.png)
+
+§
+
+Und das Web ist noch nicht "fertig erfunden".
+
+Die Erfindung der maschinellen Massen-Produktion von Büchern durch Johannes Gutenberg
+im 15.Jahrhundert war nur der Auslöser, schaffte nur die Voraussetzung für weitere
+Erfindungen und große gesellschaftliche Veränderungen: Massenhafte Verbreitung der Bibel,
+Reformation, politisches Pamphlet, Revolution, wissenschaftliche Publikation, ... .
+
+Die Erfindung des Web um 1990 herum ist wahrscheinlich eine ähnlich fruchtbare Erfindung,
+die die Voraussetzung für viele Folge-Erfindungen schafft. Die gesellschaftlichen
+Auswirkungen können wir noch nicht absehen, wir sind mittendrin:
+
+§
+
+![Abbildung: Interaktive Landkarten](../images/das-web-und-html/landkarten.png)
+
+Die interaktive Landkarte war eine sehr frühe Anwendung des Web: der "Xeroc Parc Map Viewer" ging 1993 online[&rarr;](https://en.wikipedia.org/wiki/Xerox_PARC_Map_Viewer).  Heute ist eine Reise ohne Online-Karten kaum noch vorstellbar. Was kommt nach Streetview?
+
+§
+
+![Abbildung: Buchhandeln im Internet: Amazon 1995 und Amazon 2012](../images/das-web-und-html/buchhandel.png)
+
+Bücher über das Web zu verkaufen erscheint im Nachhinein als ganz einfache Idee. Es hat den Buchmarkt
+weltweit verändert, und wird es weiter tun.  Wann werden E-Books die
+Papier-Bücher ablösen?  Wer braucht noch eine Buchhandlung in der Kleinstadt,
+wenn Amazon doch überallhin liefert?
+
+§
+
+![Abbildung: Wikipedia 2001 und 2012](../images/das-web-und-html/wikipedia.png)
+
+Im Jahr 2000 war eine Enzyklopädie noch ein teures Werk, geschrieben von wenigen 
+Professionellen. 2001 wurde Wikipedia gestartet. Die Erfindung von Wikipedia hat 
+nicht nur den Markt für Enzyklopädien zerstört, sondern auch unsere Vorstellung 
+verändert, wie Wissen gesammelt werden kann.
+
+§
+
+![Abbildung: Facebook 2004 und 2010](../images/das-web-und-html/facebook.png)
+
+Dass ich im Web speichern kann, wer meine Freundinnen und Freunde sind, um dann mit diesen kurze „Statusmeldungen“ 
+auszutauschen – das wurde erst im 21. Jahrhundert erfunden. Durch Algorithmen, die die Aufmerksamkeit 
+der User binden sollen, hat sich der Inhalt von Social Media stark verändert. Wie geht es weiter
+
+$
+
+![Abbildung: YouTube 2005 und der Preisträger des TikTok Short Film Competition beim Cannes Film Festival 2022](../images/das-web-und-html/video.jpg)
+
+Video kam erst spät auf das Web, weil es viel Bandbreite braucht. 2005 startete YouTube.
+Nach vielen Jahren als eindeutiges Monopol hat es seit kurzem einen ernsten Konkurrenten.
+TikTok hat 2024 ca 1,6 Milliarden User, YouTube 2,5 Milliarden. Wie geht es weiter?
+
+
+Weitere Quellen
+---------------
+
+ * [Internet Growth](http://growthchart.weebly.com/) by Mark Schueler
+ * [The Birth of the Web](https://home.cern/science/computing/birth-web) am Cer n
+ * [Line Mode Browser Emulator](http://line-mode.cern.ch/www/hypertext/WWW/TheProject.html) zeigt die Webseite
