@@ -4,9 +4,9 @@ order: 10
 ---
 
 Viele moderne Erfindungen sind das Ergebnis von Teamarbeit und langen
-Planungsprozessen. Nicht so das World Wide Web: es geht auf eine einzelne Person zurück.
-**Tim Berners-Lee**,  gebürtiger Engländer und studierter Physiker, hat
-es in den Jahren 1989, 1990, 1991 als EDV-Mitarbeiter am CERN  in der
+Planungsprozessen. Nicht so das World Wide Web: Es geht auf eine einzelne Person zurück.
+**Tim Berners-Lee**, gebürtiger Engländer und studierter Physiker, hat
+es in den Jahren 1989, 1990, 1991 als EDV-Mitarbeiter am CERN in der
 Schweiz entwickelt.
 
 Zu dieser Zeit – Anfang der 90er Jahre – war das Internet ein rein akademisches Projekt mit
@@ -50,10 +50,10 @@ Neben E-Mail und FTP wurden USEnet Newsgroups – ähnlich den heutigen
 Diskussionsforen –  als wichtigste Form des Datenaustausches verwendet, meist im
 Textmodus ohne grafische Oberfläche.
 
-![Abbildung 1: Der erste grafische Webbrowser, Tim Berners-Lee, die erste Webseite des CERN im Line mode browser](/images/das-web-und-html/berners-lee-browser.png)
+![Abbildung: Der erste grafische Webbrowser, Tim Berners-Lee, die erste Webseite des CERN im Line mode browser](../images/das-web-und-html/berners-lee-browser.png)
 
-Berners-Lee definierte als Eckpunkte die technischen Standards des Web  und programmierte – gemeinsam
-mit Kolleg*innen – die erste Software. In der Abbildung oben
+Berners-Lee definierte als Eckpunkte die technischen Standards des Web und programmierte – gemeinsam
+mit Kolleginnen und Kollegen – die erste Software. In der Abbildung oben
 ist links Tim Berners-Lee mit dem ersten grafischen Webbrowser abgebildet. Dieser
 Browser ist gemeinsam mit dem Betriebssystem NeXT verschwunden. Rechts ist ein
 Screenshot des Line Mode Browsers
@@ -66,7 +66,7 @@ Dieses Lehrbuch handelt hauptsächlich von der **Technik** des Web.
 Verlieren Sie dabei nicht aus den Augen, wie wichtig das Web ist, und wie sehr
 es unsere Gesellschaft schon verändert hat. Das Web ist heute überall:
 
-![Abbildung 2: das Web ist überall: auf verschiedenen Geräten, in Bildung und Arbeit, rund um die Welt](/images/das-web-und-html/web-on-many-devices.png)
+![Abbildung: das Web ist überall: Auf verschiedenen Geräten, in der Bildung und am Arbeitsplatz, rund um die Welt](../images/das-web-und-html/web-on-many-devices.png)
 
 §
 
@@ -83,13 +83,13 @@ Auswirkungen können wir noch nicht absehen, wir sind mittendrin:
 
 §
 
-![Abbildung: Interaktive Landkarten](/images/das-web-und-html/landkarten.png)
+![Abbildung: Interaktive Landkarten](../images/das-web-und-html/landkarten.png)
 
 Die interaktive Landkarte war eine sehr frühe Anwendung des Web: der "Xeroc Parc Map Viewer" ging 1993 online[&rarr;](https://en.wikipedia.org/wiki/Xerox_PARC_Map_Viewer).  Heute ist eine Reise ohne Online-Karten kaum noch vorstellbar. Was kommt nach Streetview?
 
 §
 
-![Abbildung: Buchhandeln im Internet: Amazon 1995 und Amazon 2012](/images/das-web-und-html/buchhandel.png)
+![Abbildung: Buchhandeln im Internet: Amazon 1995 und Amazon 2012](../images/das-web-und-html/buchhandel.png)
 
 Bücher über das Web zu verkaufen erscheint im Nachhinein als ganz einfache Idee. Es hat den Buchmarkt
 weltweit verändert, und wird es weiter tun.  Wann werden E-Books die
@@ -98,24 +98,24 @@ wenn Amazon doch überallhin liefert?
 
 §
 
-![Abbildung: Wikipedia 2001 und 2012](/images/das-web-und-html/wikipedia.png)
+![Abbildung: Wikipedia 2001 und 2012](../images/das-web-und-html/wikipedia.png)
 
-Im Jahr 2000 war eine Enzyklopädie noch ein teuer bezahltes Werk, geschrieben von wenigen
-Expert*innen. 2001 wurde Wikipedia gestartet. Die Erfindung der Wikipedia hat
-nicht nur den Markt für Enzyklopädien zerstört, sondern auch unsere Vorstellung
-verändert wie Wissen gesammelt werden kann.
+Im Jahr 2000 war eine Enzyklopädie noch ein teures Werk, geschrieben von wenigen 
+Professionellen. 2001 wurde Wikipedia gestartet. Die Erfindung von Wikipedia hat 
+nicht nur den Markt für Enzyklopädien zerstört, sondern auch unsere Vorstellung 
+verändert, wie Wissen gesammelt werden kann.
 
 §
 
-![Abbildung: Facebook 2004 und 2010](/images/das-web-und-html/facebook.png)
+![Abbildung: Facebook 2004 und 2010](../images/das-web-und-html/facebook.png)
 
-Dass ich am Web speichern kann wer meine FreundInnen sind, um dann mit diesen FreundInnen kurze "Status-meldungen"
-auszutausche - das wurde erst im 21.Jahrhundert erfunden. Durch Algorithmen, die die Aufmerksamkeit
-der User*innen binden sollen, hat sich der Inhalt von Social Media stark verändert. Wie geht es weiter?
+Dass ich im Web speichern kann, wer meine Freundinnen und Freunde sind, um dann mit diesen kurze „Statusmeldungen“ 
+auszutauschen – das wurde erst im 21. Jahrhundert erfunden. Durch Algorithmen, die die Aufmerksamkeit 
+der User binden sollen, hat sich der Inhalt von Social Media stark verändert. Wie geht es weiter
 
 $
 
-![Abbildung: YouTube 2005 und der Preisträger des TikTok Short Film Competition beim Cannes Film Festival 2022](/images/das-web-und-html/video.jpg)
+![Abbildung: YouTube 2005 und der Preisträger des TikTok Short Film Competition beim Cannes Film Festival 2022](../images/das-web-und-html/video.jpg)
 
 Video kam erst spät auf das Web, weil es viel Bandbreite braucht. 2005 startete YouTube.
 Nach vielen Jahren als eindeutiges Monopol hat es seit kurzem einen ernsten Konkurrenten.
@@ -123,7 +123,8 @@ TikTok hat 2024 ca 1,6 Milliarden User, YouTube 2,5 Milliarden. Wie geht es weit
 
 
 Weitere Quellen
---------------
+---------------
 
-* [The Birth of the Web](https://home.cern/science/computing/birth-web) am Cern
-* [Line Mode Browser Emulator](http://line-mode.cern.ch/www/hypertext/WWW/TheProject.html) zeigt die Webseite
+ * [Internet Growth](http://growthchart.weebly.com/) by Mark Schueler
+ * [The Birth of the Web](https://home.cern/science/computing/birth-web) am Cer n
+ * [Line Mode Browser Emulator](http://line-mode.cern.ch/www/hypertext/WWW/TheProject.html) zeigt die Webseite
