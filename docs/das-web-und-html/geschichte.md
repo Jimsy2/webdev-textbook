@@ -10,8 +10,7 @@ es in den Jahren 1989, 1990, 1991 als EDV-Mitarbeiter am CERN in der
 Schweiz entwickelt.
 
 Zu dieser Zeit – Anfang der 90er Jahre – war das Internet ein rein akademisches Projekt mit
-sehr geringen Bandbreite, wie folgendes „fact sheet“ aus der Zeit
-dokumentiert:
+sehr geringen Bandbreite, wie folgende E-Mail aus der Zeit dokumentiert:
 
 
 
@@ -50,7 +49,7 @@ Neben E-Mail und FTP wurden USEnet Newsgroups – ähnlich den heutigen
 Diskussionsforen –  als wichtigste Form des Datenaustausches verwendet, meist im
 Textmodus ohne grafische Oberfläche.
 
-![Abbildung: Der erste grafische Webbrowser, Tim Berners-Lee, die erste Webseite des CERN im Line mode browser](images/berners-lee-browser.webp)
+![Abb. 1: Der erste grafische Webbrowser, Tim Berners-Lee, die erste Webseite des CERN im Line mode browser](images/berners-lee-browser.webp)
 
 Berners-Lee definierte als Eckpunkte die technischen Standards des Web und programmierte – gemeinsam
 mit Kolleginnen und Kollegen – die erste Software. In der Abbildung oben
@@ -66,7 +65,7 @@ Dieses Lehrbuch handelt hauptsächlich von der **Technik** des Web.
 Verlieren Sie dabei nicht aus den Augen, wie wichtig das Web ist, und wie sehr
 es unsere Gesellschaft schon verändert hat. Das Web ist heute überall:
 
-![Abbildung: das Web ist überall: Auf verschiedenen Geräten, in der Bildung und am Arbeitsplatz, rund um die Welt](images/web-on-many-devices.webp)
+![Abb. 2: Das Web ist überall: Auf verschiedenen Geräten, in der Bildung und am Arbeitsplatz, rund um die Welt](images/web-on-many-devices.webp)
 
 
 
@@ -83,7 +82,7 @@ Auswirkungen können wir noch nicht absehen, wir sind mittendrin:
 
 
 
-![Abbildung: Interaktive Landkarten](images/landkarten.webp)
+![Abb. 3: Interaktive Landkarten](images/landkarten.webp)
 
 Die interaktive Landkarte war eine sehr frühe Anwendung des Web: der "Xeroc Parc Map Viewer" ging 1993 online[&rarr;](https://en.wikipedia.org/wiki/Xerox_PARC_Map_Viewer).  Heute ist eine Reise ohne Online-Karten kaum noch vorstellbar. Was kommt nach Streetview?
 
@@ -115,7 +114,7 @@ der User binden sollen, hat sich der Inhalt von Social Media stark verändert. W
 
 $
 
-![Abbildung: YouTube 2005 und der Preisträger des TikTok Short Film Competition beim Cannes Film Festival 2022](images/video.jpg)
+![Abbildung: YouTube 2005 und der Preisträger des TikTok Short Film Competition beim Cannes Film Festival 2022](images/video.webp)
 
 Video kam erst spät auf das Web, weil es viel Bandbreite braucht. 2005 startete YouTube.
 Nach vielen Jahren als eindeutiges Monopol hat es seit kurzem einen ernsten Konkurrenten.
