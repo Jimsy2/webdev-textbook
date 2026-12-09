@@ -10,31 +10,30 @@ Validator
 
 
 Um Fehler im HTML-Code zu finden reicht ein Webbrowser nicht aus. Wie oben beschrieben
-sind Webbrowser sehr tolerant, was kaputten Code   betrifft.
-Für eine strenge Prüfung
-des HTML-Codes kann man den Validator des W3C verwenden:
+sind Webbrowser sehr tolerant, was kaputten Code betrifft.
+Für eine strenge Prüfung des HTML-Codes kann man den Validator des W3C verwenden:
 
 [http://validator.w3.org/](http://validator.w3.org/)
 
-![Abbildung 11:  Der HTML-Validator des World Wide Web Consortiums](/images/das-web-und-html/w3-validator-frontpage.png)
+![Abbildung 11:  Der HTML-Validator des World Wide Web Consortiums](images/w3-validator-frontpage.webp)
 
-§
+
 
 Die Fehlermeldungen des Validators muss man sorgfältig lesen, von oben nach unten
 durcharbeiten und reparieren. Mit etwas Glück repariert man das erste Problem und viele
 Folge-Fehler fallen damit auch weg.
 
-![Abbildung 12:  Fehlermeldung des Validators](/images/das-web-und-html/w3-validator-error.png)
+![Abbildung 12:  Fehlermeldung des Validators](images/w3-validator-error.webp)
 
 Die Fehlermeldung in Abbildung 12 geht auf einen Tippfehler zurück: der schließende Tag
 wurde falsch geschreiben.
 
-§
+
 
 Wenn der Code dem HTML-Standard entspricht erscheint eine
 Erfolgsmeldung:
 
-![Abbildung 13:   Erfolgsmeldung des Validators](/images/das-web-und-html/w3-validator-ok.png)
+![Abbildung 13:   Erfolgsmeldung des Validators](images/w3-validator-ok.webp)
 
 
 
@@ -50,7 +49,7 @@ Man braucht folgende Informationen: den Namen des Servers, Portnummer, Usernamen
 Passwort, in welchen Ordner Sie die Daten speichern, unter welcher URL die Daten im Web
 sichtbar sind.
 
-§
+
 
 Ein hypothetisches Beispiel: Auf dem Server meinhoster.at ist auch ihre
 Domain meinefirma.at untergebracht. Die Konfiguration ist wahrscheinlich so ähnlich:
@@ -61,7 +60,7 @@ Domain meinefirma.at untergebracht. Die Konfiguration ist wahrscheinlich so ähn
 * Ordner bei Upload public_html/
 * URL http://meinefirma.at
 
-§
+
 
 Ein paar Programme zum Upload:
 
@@ -70,7 +69,7 @@ Ein paar Programme zum Upload:
 * [Extension sftp von liximono](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp) für VS Code
 * [Web Editor PHPStorm](https://www.jetbrains.com/academy/student-pack/):  Upload ist nach der Definition einer „Server Access Configuration“ möglich, auf Windows und Mac.
 
-§
+
 
 Achten Sie beim Upload darauf, dass die Ordnerstruktur   und die relative
 Position der Dateien beibehalten wird; nur dann funktionieren die relativen
@@ -83,18 +82,18 @@ Buttons mit dem Pfeil nach rechts in den richtigen Ordner hochladen.
 Mit Drag-and-Drop kann man es aber auch schaffen, die Datei in den falschen
 Ordner hochzuladen. Dann funktionieren die relativen Links nicht mehr.
 
-![Upload einer Datei in den falschen Ordner](/images/das-web-und-html/upload-falsch.png)
+![Upload einer Datei in den falschen Ordner](images/upload-falsch.webp)
 
-§
+
 
 
 Bevor Sie mit PHPStorm ihre Site hochladen können müssen Sie unter
 Tools → Deployment → Configuration die richtige Konfiguration eintragen:
 
-![Bearbeiten der Deployment-Konfiguration in PHPStrom](/images/das-web-und-html/phpstorm-upload-config.png)
+![Bearbeiten der Deployment-Konfiguration in PHPStrom](images/phpstorm-upload-config.webp)
 
 
-§
+
 
 Die anderen erwähnten Programme funktionieren sehr ähnlich, bieten aber etwas
 weniger Automatik.
