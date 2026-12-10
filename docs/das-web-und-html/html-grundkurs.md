@@ -6,87 +6,89 @@ Wir werden HTML in der aktuellen Version verwenden. Die wichtigsten HTML-Tags (L
 Tabellen, Formulare) werden Sie bald auswendig können. Alle Details können Sie im Internet
 nachschlagen.
 
-HTML hat wurde in den vergangenen Jahrzehnten stetig weiter entwickelt. Die Version 5 wurde im 
-Jahr 2014 veröffentlicht, danach sollte es keine neuen Versionsnummern mehr geben.
+HTML wurde in den vergangenen Jahrzehnten stetig weiterentwickelt. Die Version 5 wurde im
+Jahr 2014 veröffentlicht. Danach gab noch HTML 5.1 (2016) und 5.2 (2017) als W3C-Empfehlungen –
+seit 2021 pflegt das W3C den „WHATWG HTML Living Standard“ (ohne neue Versionsnummern). 
 
 
 In den Jahren davor wurde auch XHTML neben HTML verwendet. Das X von XHTML
 steht für eXtensible (erweiterbar). Die Dateien haben dabei weiterhin die
-Endung .htm oder .html (nur sehr selten oder .xhtm, .xhtml). Im Unterschied zu HTML war
+Endung `.htm` oder `.html` (nur sehr selten `.xhtm` oder `.xhtml`). Im Unterschied zu HTML war
 XHTML strenger in der Schreibweise. Im Web finden Sie sowohl Tutorials zu HTML als
 auch zu XHTML – lassen Sie sich davon nicht verwirren und lernen
-Sie HTML5 bzw. den neusten HTML Living Standard.
+Sie HTML5 bzw. den neuesten HTML Living Standard.
 
 
 Arbeitsablauf
 -------------
 
-Der Arbeitsablauf beim Erstellen von HTML ist eine endlose Schleife:
+Der Arbeitsablauf beim Erstellen von HTML-Code folgt klassisch diesen Schritten:
 
-1. Code im Editor eintippen
-2. Abspeichern
-3. Zum Browser wechseln
-4. Neu Laden, das Ergebnis betrachten
-5. Wenn nicht zufrieden mit dem Ergebnis (meistens), zurück zu 1.
+ 1. Code im Editor eintippen
+ 2. Abspeichern
+ 3. Zum Browser wechseln
+ 4. Neu laden, das Ergebnis betrachten
+ 5. Wenn nicht zufrieden mit dem Ergebnis (meistens), zurück zu 1.
 
 Es gibt verschiedene Online-Tools, um HTML auszuprobieren:
 
-* [Slowparse](https://mozilla.github.io/slowparse/) hilft Fehler zu finden (unterstützt keine modernes CSS)
+ - [WebMaker](https://webmaker.app) – Code-Editor für HTML, CSS, JavaScript
+ - [Slowparse](https://mozilla.github.io/slowparse/) – hilft, Fehler zu finden (unterstützt kein modernes CSS)
 
 
 Zeichensatz
 -----------
 
-HTML-Dateien bestehen aus reinem Text, in unserem Falle entweder aus Text im Format
-ISO 8859-1 (Latin-1) oder im Format UTF-8.  Mit Latin-1 ist man auf das
-lateinische Alphabet mit westeuropäischen Sonderzeichen beschränkt - man kann
-im selben Dokument nicht auch grieschische, hebräische, arabische, japanische
-Zeichen darstellen.   
-Mit ISO-Latin-15 wurde unter anderem das selten benutzte ¤ (&#xA4;) durch das fehlende Euro-Währungszeichen ersetzt, was zeigt, wie eng die Grenzen älterer 8-Bit-Zeichensätze gesteckt waren, wenn neue Zeichen hinzukommen sollten. 
-Mit UTF-8 hat man den gesamten Zeichensatz der Menschheit
-zur Verfügung.  Deswegen sollte man UTF-8 verwenden.
+HTML-Dateien bestehen aus reinem Text, in unserem Fall entweder aus Text im Format
+ISO 8859-1 (Latin-1) oder im Format UTF-8. Mit Latin-1 ist man auf das
+lateinische Alphabet mit westeuropäischen Sonderzeichen beschränkt – man kann
+im selben Dokument nicht auch griechische, hebräische, arabische oder japanische
+Zeichen darstellen.
+Mit ISO-Latin-15 wurde unter anderem das selten benutzte ¤ (`&#xA4;`) durch das fehlende Euro-Währungszeichen ersetzt, was zeigt, wie eng die Grenzen älterer 8-Bit-Zeichensätze gesteckt waren, wenn neue Zeichen hinzukommen sollten.
+Mit UTF-8 hat man fast alle Zeichen der Welt zur Verfügung. 
+Deswegen sollte man UTF-8 verwenden.
 
 ![](images/vscodeutf8.webp)
 
-So sieht das in Visual Studio Code aus wenn alles gut läuft:
-VS Code glaubt, dass die Datei als UTF-8 gespeichert werden soll,
-was mit dem im HTML Code angegebenen `charset` übereinstimmt.
+So sieht das in Visual Studio Code aus, wenn alles gut läuft:
+VS Code erkennt, dass die Datei als UTF-8 gespeichert werden soll,
+was mit dem im HTML-Code angegebenen `charset` übereinstimmt.
 
 
 
 Sonderzeichen
 -------------
 
-Sonderzeichen lassen sich in HTML über „Character Entities“ hinzufügen. 
+Sonderzeichen lassen sich in HTML über „Character Entities“ einfügen. 
 Einige davon haben Namen in der Form `&name;` (wie z.B. `&euro;`), andere sind
-nur über die Nummer ihres Unicode-Codepunktes zu erreichen (z.B. `&#8364;` oder `&#x20AC;`).
+nur über die Nummer ihres Unicode-Codepunkt zu erreichen (z.B. das große Ess-Zett).
 
+Da `<` den Beginn eines Tags markiert muss es so gut wie immer durch die entsprechende 
+Entity ersetzt werden, wenn es als normales Zeichen behandelt werden soll. Auch für andere Zeichen kann eine Ersetzungen erforderlich sein:
 
-Folgende Character Entities müssen Sie verwenden:
-
-| Zeichen  | HTML-Entity |
-|:--------:|:-----------:|
-| &lt;     | &amp;lt;    |
-| &gt;     | &amp;gt;    |
-| &amp;    | &amp;amp;   |
-| "        | &amp;quot;  |
-| '        | &amp;apos;  |
+| Zeichen | HTML-Entity |
+|:-------:|:-----------:|
+| &lt;    | &amp;lt;    |
+| &gt;    | &amp;gt;    |
+| &amp;   | &amp;amp;   |
+| "       | &amp;quot;  |
+| '       | &amp;apos;  |
 
 <!-- {: class="table table-condensed table-bordered" style="width:auto"} -->
 
 
 Folgende Character Entities sind ein Erbe aus der Zeit vor UTF-8. Mit UTF-8 sollte man einfach die Umlaute und das scharfe ß direkt verwenden:
 
-| Zeichen  | HTML-Entity |
-|:--------:|:-----------:|
-| ä        | &amp;auml;  |
-| Ä        | &amp;Auml;  |
-| ö        | &amp;ouml;  |
-| Ö        | &amp;ouml;  |
-| ü        | &amp;uuml;  |
-| Ü        | &amp;Uuml;  |
-| ß        | &amp;szlig; |
-| ẞ        | &amp;#7838; |
+| Zeichen | HTML-Entity |
+|:-------:|:-----------:|
+| ä       | &amp;auml;  |
+| Ä       | &amp;Auml;  |
+| ö       | &amp;ouml;  |
+| Ö       | &amp;Ouml;  |
+| ü       | &amp;uuml;  |
+| Ü       | &amp;Uuml;  |
+| ß       | &amp;szlig; |
+| ẞ       | &amp;#7838; |
 
 <!-- {: class="table table-condensed table-bordered" style="width:auto"} -->
 
@@ -96,25 +98,28 @@ HTML-Tags
 
 Zur Strukturierung von Texten (und anderen Objekten) werden HTML-Tags verwendet.
 
-1.  Tags sind zwischen spitzen Klammern eingeschlossen (kleiner-gleich und größer-gleich Zeichen).
-2.  Zu (fast) jedem "Anfangs-Tag" gibt es einen „End-Tag“, der sich nur durch
-    den Schrägstrich vom Anfangs-Tag unterscheidet.  Z. B. `<p>`hier der Absatz`</p>`.
-    Das ganze ist ein HTML-Element. Im Beispiel ein Absatz (engl. paragraph). 
-3.  Nur für XHTML mussten "alleinstehende" Tags mit einem Schrägstrich am Ende
-    geschrieben werden:  `<br />`. Das Leerzeichen vor dem Schrägstrich erhöhte dabei die Erkennung 
-    durch ältere  Webbrowser. In HTML5 schreibt man diesen Tag (wieder) als `<br>`
-4.  In XHTML wurden Tags immer klein geschrieben, bei HTML wird die Groß- oder Kleinschreibung nicht
-    unterschieden. 
+1. Tags beginnen mit einem Kleiner-als-Zeichen und enden mit einem Größer-als-Zeichen,
+   welche das Tag samt Attributen wie spitzen Klammern umschließen. Z. B. `<title>`
+2. Zu fast jedem „Anfangs-Tag“ gibt es einen „End-Tag“, das sich nur durch
+   einen Schrägstrich vom Anfangs-Tag unterscheidet.  Z. B. `<p>`hier der Absatz`</p>`.
+   Das Ganze ist ein HTML-Element. Im Beispiel ein Absatz (engl. *paragraph*). 
+3. Nur für XHTML mussten „alleinstehende“ Tags mit einem Schrägstrich am Ende
+   geschrieben werden:  `<br />`. Das Leerzeichen vor dem Schrägstrich erhöhte dabei die Erkennung 
+   durch ältere  Webbrowser. In HTML5 schreibt man diesen Tag (wieder) als `<br>`.
+4. In XHTML wurden Tags immer klein geschrieben, bei HTML wird die Groß-/Kleinschreibung 
+   im Tag-Namen nicht unterschieden.
 
 
 Whitespace
 ----------
 
-Sogenannter „whitespace“ - das sind mehrere Leerzeichen,
-Tabulatoren und Zeilenumbrüche hintereinander – wird vom Browser völlig ignoriert. Ob Sie
-also in Ihrer HTML-Datei ein Leerzeichen oder 7 Leerzeilen einfügen macht keinen
-Unterschied. (gar kein Leerzeichen oder ein Leerzeichen macht schon einen Unterschied)
-Die folgenden beiden Dokumente sind also äquivalent:
+Sogenannte „Whitespace Character“ – das sind Leerzeichen, Tabulatoren und Zeilenumbrüche 
+werden vom Browser nicht 1:1 wie eingegeben dargestellt, sondern zusammengefasst, wenn
+es mehrere hintereinander sind oder ignoriert, wenn sie sich am Anfang oder Ende eines
+Elementes befinden. 
+Ob Sie also in Ihrern Text ein Leerzeichen oder 7 Leerzeilen einfügen macht keinen
+Unterschied (gar kein Leerzeichen oder ein Leerzeichen macht schon einen Unterschied).
+Die folgenden beiden Elemente sind also äquivalent:
 
 ```html
     <p>Halli       Hallo</p>
@@ -184,10 +189,7 @@ Probleme mit nicht kompatiblen Seiten kann man auf [webcompat](https://webcompat
 
 ### Unbekannte Attribute
 
-
-Neue Attribute Tags, die z. B. ein
-Browser nicht erkennt, sind zu ignorieren – es gibt
-**keine Fehlermeldungen**!
+Neue oder unbekannte Attribute, die ein Browser nicht erkennt, werden nicht beanstandet – es gibt **keine Fehlermeldungen**!
 
 Das Attribut `bli`, welches nicht zu HTML gehört, also kein Browser kennt, wird wie andere
 unbekannte Attribute einfach ignoriert.
