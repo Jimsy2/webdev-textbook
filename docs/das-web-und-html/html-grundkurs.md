@@ -6,45 +6,47 @@ Wir werden HTML in der aktuellen Version verwenden. Die wichtigsten HTML-Tags (L
 Tabellen, Formulare) werden Sie bald auswendig können. Alle Details können Sie im Internet
 nachschlagen.
 
-HTML hat wurde in den vergangenen Jahrzehnten stetig weiter entwickelt. Die Version 5 wurde im Jahr 2014 veröffentlicht, danach sollte es keine neuen Versionsnummern mehr geben.
-
+HTML hat wurde in den vergangenen Jahrzehnten stetig weiter entwickelt. Die Version 5 wurde im 
+Jahr 2014 veröffentlicht, danach sollte es keine neuen Versionsnummern mehr geben.
 
 
 In den Jahren davor wurde auch XHTML neben HTML verwendet. Das X von XHTML
-steht für die Kompatibilität mit XML. Die Dateien haben dabei weiterhin die
+steht für eXtensible (erweiterbar). Die Dateien haben dabei weiterhin die
 Endung .htm oder .html (nur sehr selten oder .xhtm, .xhtml). Im Unterschied zu HTML war
 XHTML strenger in der Schreibweise. Im Web finden Sie sowohl Tutorials zu HTML als
 auch zu XHTML – lassen Sie sich davon nicht verwirren und lernen
-Sie HTML5 bzw. den versionslosen HTML Living Standard.
+Sie HTML5 bzw. den neusten HTML Living Standard.
 
 
 Arbeitsablauf
 -------------
+
 Der Arbeitsablauf beim Erstellen von HTML ist eine endlose Schleife:
 
 1. Code im Editor eintippen
 2. Abspeichern
 3. Zum Browser wechseln
 4. Neu Laden, das Ergebnis betrachten
-5. meistens: Nicht zufrieden mit dem Ergebnis sein, daher zurück zu 1.
+5. Wenn nicht zufrieden mit dem Ergebnis (meistens), zurück zu 1.
 
 Es gibt verschiedene Online-Tools, um HTML auszuprobieren:
 
-* [Slowparse](http://toolness.github.com/slowparse/demo/) erklärt die Struktur von HTML, hilft Fehler zu finden
+* [Slowparse](https://mozilla.github.io/slowparse/) hilft Fehler zu finden (unterstützt keine modernes CSS)
+
 
 Zeichensatz
 -----------
 
 HTML-Dateien bestehen aus reinem Text, in unserem Falle entweder aus Text im Format
-ISO 8859-1 (Latin-1)  oder im Format UTF-8. Mit Latin-1 ist man auf das
+ISO 8859-1 (Latin-1) oder im Format UTF-8.  Mit Latin-1 ist man auf das
 lateinische Alphabet mit westeuropäischen Sonderzeichen beschränkt - man kann
 im selben Dokument nicht auch grieschische, hebräische, arabische, japanische
-Zeichen darstellen.  Mit UTF-8 hat man den gesamten Zeichensatz der Menschheit
-zur Verfügung. Deswegen sollte man UTF-8 verwenden.
+Zeichen darstellen.   
+Mit ISO-Latin-15 wurde unter anderem das selten benutzte ¤ (&#xA4;) durch das fehlende Euro-Währungszeichen ersetzt, was zeigt, wie eng die Grenzen älterer 8-Bit-Zeichensätze gesteckt waren, wenn neue Zeichen hinzukommen sollten. 
+Mit UTF-8 hat man den gesamten Zeichensatz der Menschheit
+zur Verfügung.  Deswegen sollte man UTF-8 verwenden.
 
-
-
-![](/images/das-web-und-html/vscodeutf8.png)
+![](images/vscodeutf8.webp)
 
 So sieht das in Visual Studio Code aus wenn alles gut läuft:
 VS Code glaubt, dass die Datei als UTF-8 gespeichert werden soll,
@@ -55,8 +57,10 @@ was mit dem im HTML Code angegebenen `charset` übereinstimmt.
 Sonderzeichen
 -------------
 
-Sonderzeichen in HTML nennt man „character entities“. Sie haben
-die From `&entityname;`
+Sonderzeichen lassen sich in HTML über „Character Entities“ hinzufügen. 
+Einige davon haben Namen in der Form `&name;` (wie z.B. `&euro;`), andere sind
+nur über die Nummer ihres Unicode-Codepunktes zu erreichen (z.B. `&#8364;` oder `&#x20AC;`).
+
 
 Folgende Character Entities müssen Sie verwenden:
 
@@ -67,10 +71,11 @@ Folgende Character Entities müssen Sie verwenden:
 | &amp;    | &amp;amp;   |
 | "        | &amp;quot;  |
 | '        | &amp;apos;  |
-{: class="table table-condensed table-bordered" style="width:auto"}
+
+<!-- {: class="table table-condensed table-bordered" style="width:auto"} -->
 
 
-Folgende Character Entities sind ein Erbe aus der Zeit vor UTF-8. Heute sollte man einfach die Umlaute und das scharfe ß direkt verwenden:
+Folgende Character Entities sind ein Erbe aus der Zeit vor UTF-8. Mit UTF-8 sollte man einfach die Umlaute und das scharfe ß direkt verwenden:
 
 | Zeichen  | HTML-Entity |
 |:--------:|:-----------:|
@@ -82,20 +87,24 @@ Folgende Character Entities sind ein Erbe aus der Zeit vor UTF-8. Heute sollte m
 | Ü        | &amp;Uuml;  |
 | ß        | &amp;szlig; |
 | ẞ        | &amp;#7838; |
-{: class="table table-condensed table-bordered" style="width:auto"}
+
+<!-- {: class="table table-condensed table-bordered" style="width:auto"} -->
 
 
 HTML-Tags
 ---------
 
-Die gewünschte Formatierung des Textes wird mit HTML-Tags angegeben
+Zur Strukturierung von Texten (und anderen Objekten) werden HTML-Tags verwendet.
 
 1.  Tags sind zwischen spitzen Klammern eingeschlossen (kleiner-gleich und größer-gleich Zeichen).
 2.  Zu (fast) jedem "Anfangs-Tag" gibt es einen „End-Tag“, der sich nur durch
-den Schrägstrich vom Anfangs-Tag unterscheidet.  Z. B. `<p>`hier der Absatz`</p>`.
+    den Schrägstrich vom Anfangs-Tag unterscheidet.  Z. B. `<p>`hier der Absatz`</p>`.
+    Das ganze ist ein HTML-Element. Im Beispiel ein Absatz (engl. paragraph). 
 3.  Nur für XHTML mussten "alleinstehende" Tags mit einem Schrägstrich am Ende
-geschrieben werden:  `<br />`. Das Leerzeichen vor dem Schrägstrich erhöhte dabei die Erkennung durch ältere Webbrowser. In HTML5 schreibt man diesen Tag (wieder) als `<br>`
-4.  In XHTML wurden Tags immer klein geschrieben, bei HTML ist  die Groß- oder Kleinschreibung egal.
+    geschrieben werden:  `<br />`. Das Leerzeichen vor dem Schrägstrich erhöhte dabei die Erkennung 
+    durch ältere  Webbrowser. In HTML5 schreibt man diesen Tag (wieder) als `<br>`
+4.  In XHTML wurden Tags immer klein geschrieben, bei HTML wird die Groß- oder Kleinschreibung nicht
+    unterschieden. 
 
 
 Whitespace
@@ -107,20 +116,17 @@ also in Ihrer HTML-Datei ein Leerzeichen oder 7 Leerzeilen einfügen macht keine
 Unterschied. (gar kein Leerzeichen oder ein Leerzeichen macht schon einen Unterschied)
 Die folgenden beiden Dokumente sind also äquivalent:
 
-<htmlcode caption="Zeilenumbruch im Code ist egal, Darstellung gleich">
-    <p>Halli
-    Hallo</p>
-
-
-__|__
+```html
+    <p>Halli       Hallo</p>
     <p>
     Halli
     Hallo
     </p>
-</htmlcode>
+```
+***Beispiel: Zeilenumbrüche und Leerzeichen - die Darstellung beider p-Elemente ist identisch***
 
 Zeilenumbruch
-------------
+-------------
 
 Nur die Tags beeinflussen die Darstellung der Webseite. Sie müssen den Tag
  `<br>` verwenden um einen Zeilenumbruch  auf der Webseite zu erzwingen
@@ -138,9 +144,9 @@ Darstellung, Ersatztext), und `loading`.
 * `loading="eager"` - das Bild wird auf jeden Fall sofort geladen
 * `loading="lazy"` - das Bild wird erst geladen, wenn es in den sichtbaren Bereich scrollt
 
-<htmlcode>
+```html
 <img src="neu.svg" alt="Das ist neu!" loading="lazy">
-</htmlcode>
+```
 
 Es ist egal, in welcher Reihenfolge Sie die Attribute schreiben.
 
@@ -148,25 +154,20 @@ Der Wert eines Attributes wird in Anführungszeichen geschrieben.
 Wenn man keine Anführungszeichen schreibt (nicht erlauft in XHTML), endet der Wert beim nächsten Leerzeichen
 oder beim Ende des Tags:
 
-<htmlcode>
+```html
 <img alt="Das ist neu!" src=neu.svg>
-
-
-
-__|__
 <img
   src="neu.svg"
   alt="Das ist Neu!">
-</htmlcode>
+```
 
 ACHTUNG! Ein häufiger Fehler ist es, das zweite Anführungszeichen zu vergessen.
 
-<htmlcode>
+```html
   <img alt="Das ist neu!" src=\"neu.svg width=400>
   Hier wäre noch Text
   <strong>aber er wird jetzt nicht mehr angezeigt!</strong>
-</htmlcode>
-
+```
 
 
 Kompatibilität
@@ -192,12 +193,12 @@ Das Attribut `bli`, welches nicht zu HTML gehört, also kein Browser kennt, wird
 unbekannte Attribute einfach ignoriert.
 
 
-<htmlcode>
+```html
 <img  alt="Das ist Neu!"
     bli="bla, blo"
     src="neu.svg"
     >
-</htmlcode>
+```
 
 ### Unbekannte Tags
 
@@ -207,15 +208,17 @@ einführen würde, können Sie diesen Tag auf Ihrer Webseite verwenden. Der Text
 jedoch nur in den neuesten Versionen der Browser (die schon die Version 21 kennen)
 hüpfend dargestellt. In älteren Browsern wird der Tag &lt;jump&gt; ignoriert:
 
-<htmlcode caption="Neuer Tag in neuem Browser, Interpretation in altem Browser">
+***Neuer Tag in neuem Browser, Interpretation in altem Browser***
+
+```html
 <p>Dies ist meine erste
 <jump>supercoole</jump>
 Webseite!!!! </p>
-__|__
+
 <p>Dies ist meine erste
 supercoole
 Webseite!!!!</p>
-</htmlcode>
+```
 
 
 
@@ -223,7 +226,7 @@ Text formatieren
 ----------------
 
 Die in diesem Kapitel gezeigten Tags finden Sie auch
-auf der [Demo Seite](/images/das-web-und-html/text.html).
+auf der [Demo Seite](images/text.html).
 
 
 Wir unterscheiden zwischen HTML-Tags die Blöcke definieren, und solchen die das nicht tun,
@@ -231,25 +234,17 @@ genannt "inline" Tags.
 Blockbildende Tags beanspruchen immer einen rechteckigen Bereich bei der Ausgabe, inline
 Tags tun das nicht.
 
-
-
-<div class="resizable">
-<p style="background-color:#ddd">Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
-I am a block level element - p for paragraph.  Ich bin ein blockbildender Tag, nämlich ein Pargraph P. I am a block level element - p for paragraph. <em style="background-color: red;">Und ein em
+<blockquote style="background-color:#ddd">
+Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
+I am a block level element - p for paragraph.  Ich bin ein blockbildender Tag, nämlich ein Pargraph P. I am a block level element - p for paragraph. <em style="color:crimson">Und ein em
 in der Mitte. And some inline content  right here.</em> Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
 I am a block level element - p for paragraph.
-</p>
+</blockquote>
 
-<p style="background-color:#ddd">Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
-I am a block level element - p for paragraph.  Ich bin ein blockbildender Tag, nämlich ein Pargraph P.  <em style="background-color: red;">Und ein em
-in der Mitte. And some inline content  right here.</em> Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
-
-</p>
-<p style="background-color:#ddd">Ich bin ein blockbildender Tag, nämlich ein Pargraph P. I am a block level element - p for paragraph. <em style="background-color: red;">Und ein em
+<blockquote style="background-color:#ddd">Ich bin ein blockbildender Tag, nämlich ein Pargraph P. I am a block level element - p for paragraph. <em style="color:crimson">Und ein em
 in der Mitte. And some inline content  right here.</em> Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
 I am a block level element - p for paragraph.
-</p>
-</div>
+</blockquote>
 
 
 In diesem Beispiel sieht man drei Absätze (blockbildene p-Tags, grau eingefärbt), die
@@ -264,62 +259,72 @@ je nach Schriftgröße und vorhandenem Platz neu umgebrochen.
 Der Zeilenumbruch ist also nicht aufgabe des Autors, der Autorin,
 sondern des Webbrowsers.
 
-<htmlcode caption="Normaler Fließ-Text">
+***Normaler Fließ-Text***
+
+```html
 <p>Text text text, text text. Text
 text text, text text. Text text
 text, text text. Text und text text,
 text text. </p>
-</htmlcode>
+```
 
 In folgendem Beispiel wird mit dem Attribut `style` ein bisschen CSS verwendet.
 CSS ist für die Darstellung von
 HTML zuständig. Hier wird der Text im Absatz zentriert.
 
-<htmlcode caption="Zentrierter Text">
+***Zentrierter Text***
+
+```html
 <p style="text-align:center;">Text
 Zentrierter text text, text text. Text text
 text, text text. Zentrierter text text text,
 text text. Text und text text, text
 text. </p>
-</htmlcode>
-
-§
+```
 
 Überschriften werden für die Strukturierung des Textes verwendet,
 mehr als 3 Ebenen braucht man selten:
 
-<htmlcode caption="Überschriften">
+***Überschriften***
+
+```html
 <h1>Überschriftstext</h1>
 <h2>Überschriftstext</h2>
 <h3>Überschriftstext</h3>
-</htmlcode>
+```
 
 Der `nav` Tag dient zur Auszeichnung von
 Navigations-Menüs. Achtung: dieser Tag hat erst mal
 keine sichtbare Wirkung.
 
-<htmlcode caption="Bereich mit Navigations-Menü, Links">
+***Bereich mit Navigations-Menü, Links***
+
+```html
 <nav>
    <a href="index.html">Home</a>
    ....
 </nav>
-</htmlcode>
+```
 
 Auch die folgenden drei Tags haben keine sichtbare Wirkung,
 sondern dienen erst mal nur zu Strukturierung des Dokuments.
 
-<htmlcode caption="Weitere Tags zur Strukturierung der Seite">
+***Weitere Tags zur Strukturierung der Seite***
+
+```html
 <header> .... </header>
 <footer> .... </footer>
 <aside> .... </aside>
-</htmlcode>
+```
 
 Für umfangreiche Zitate gibt es einen blockbildenden Tag:
 
-<htmlcode caption="Block-Zitat (eingerückt)">
+***Block-Zitat (eingerückt)***
+
+```html
 <blockquote>Alle meine Entchen<br>
 schwimmen auf dem See</blockquote>
-</htmlcode>
+```
 
 ### Nicht-Blockbildende Tags für Text
 
@@ -328,10 +333,12 @@ in logische und physische Elemente.
 
 Die logischen Tags geben die genaue Darstellung nicht vor.
 
-<htmlcode caption="inline Tags zum formatieren von Text">
+***inline Tags zum formatieren von Text***
+
+```html
 Eine <strong>sehr wichtige</strong> Sache     (stark betont, meist fett)
 und eine <em>interessante</em> Sache.         (betont, meist kursiv)
-</htmlcode>
+```
 
 
 
@@ -339,13 +346,14 @@ Physische Tags geben die genaue Darstellung vor. Heute werden stattdessen Styles
 verwendet, und sollte möglichst nicht mehr verwendet werden. Sie werden
 diese Tag vor allem in „alten“ Dokumenten aber noch finden:
 
+***veraltete Tags zum formatieren von Text***
 
-<htmlcode caption="veraltete Tags zum formatieren von Text">
+```html
 Eine <b>fette</b> Sache                      (VERALTET!)
 Eine <i>schräge</i> Sache                    (VERALTET!)
 <font face="Arial">Text</font>               (VERALTET!)
 <font color="red">rot</font>                 (VERALTET!)
-</htmlcode>
+```
 
 Heute verwendet man CSS im `style`-Attribut statt dessen.  Das lernen wir später.
 
@@ -357,7 +365,9 @@ Bilder werden in separaten Dateien gespeichert, in der HTML-Datei erfolgt nur ei
 auf die Datei des Bildes. Als Attribut `src` im `img`-Tag können Sie eine
 absolute oder relative URL angeben:
 
-<htmlcode caption="Bilder">
+***Bilder***
+
+```html
 <img src="http://www.google.at/intl/de_at/images/logo.svg" alt="Google">
 <img src="neu.svg">
 <img src="10prozent.svg" alt="jetzt 10% verbilligt!">
@@ -366,7 +376,7 @@ absolute oder relative URL angeben:
     (ohne Ersatztext, weil das Bild zur zur Dekoration dient)
 <img src="neu.svg" style="float:left;" alt="neu">
     (Bild nach links, Text fließt rechts vorbei)
-</htmlcode>
+```
 
 Für Blinde, Suchmaschinen, Browser die keine Bilder darstellen können, u.s.w. gibt man für
 jedes Bild einen Alternativtext (Attribut `alt`) an. Mit dem Firefox AddOn
@@ -374,21 +384,21 @@ jedes Bild einen Alternativtext (Attribut `alt`) an. Mit dem Firefox AddOn
 Abbildung 10 zeigt die Verwendung dieses Features am Beispiel eines Wetterberichts.
 
 
-![Abbildung 10: Wetterbericht mit Bildern und ohne Bilder (nur ALT-Texte)](/images/das-web-und-html/wetter-alt.png)
+![Abbildung 10: Wetterbericht mit Bildern und ohne Bilder (nur ALT-Texte)](images/wetter-alt.webp)
 
 Als Datenformate für <img>-Bilder werden ein Vektor-Format und drei Pixel-Formate von vielen Browsern
 unterstützt:
 
 ### svg
 
-![Beispiel für ein SVG Bild: rechteck und kreis](/images/das-web-und-html/example-svg.svg)
+![Beispiel für ein SVG Bild: rechteck und kreis](images/example-svg.svg)
 
 Vektor-Format, das Bild kann beliebig groß oder klein dargestellt werden. Sehr beliebt für Icons, siehe auch [iconssear.ch](https://iconsear.ch/)
 
 
 ### GIF
 
-![Beispiel für ein gif Bild: Animation](/images/das-web-und-html/example-gif.gif)
+![Beispiel für ein gif Bild: Animation](images/example-gif.gif)
 
 (Bild: Internet Meme, Quelle unbekannt)
 
@@ -412,12 +422,12 @@ das erste Bild als normales PNG anzeigen.
 Allerdings haben Formate wie WebP und AVIF eine effizientere Kompression und werden 
 besser oder vergleichbar gut von Browsern unterstützt.
 
-![Beispiel für ein animiertes png Bild: Animation](/images/das-web-und-html/example-apng.apng)
+![Beispiel für ein animiertes png Bild: Animation](images/example-apng.apng)
 
 
 ### jpg, webp, avif
 
-![Beispiel für ein jpg Bild: verschiedene Kompression](/images/das-web-und-html/example-jpg.jpg)
+![Beispiel für ein jpg Bild: verschiedene Kompression](images/example-jpg.jpg)
 
 (Bild von [Michael Gäbler und AzaToth](https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_small_gradual_decrease_of_quality.png), CC-SA)
 
@@ -435,7 +445,7 @@ und können auch alpha Transparenz und Animation.
 
 ### png
 
-![Beispiel für ein PNG Bild: Würfel mit Alpha-Transparnz](/images/das-web-und-html/example-png.png)
+![Beispiel für ein PNG Bild: Würfel mit Alpha-Transparnz](images/example-png.webp)
 
 (Bild von [Ed g2s](https://commons.wikimedia.org/wiki/File:PNG_transparency_demonstration_1.png), CC-SA)
 Weniger Kompression als JPG, aber Alpha-Transparenz.
@@ -462,7 +472,9 @@ Links
 Als Attribut href  des Link  können Sie eine absolute oder relative
 URL angeben:
 
-<htmlcode caption="Links">
+***Links***
+
+```html
 Link zu Webseite (absolute URL)
     <a href="http://cnn.com">zu CNN</a>
 Link zu Webseite im selben Ordner (relative URL)
@@ -471,7 +483,7 @@ Link zu E-Mail Adresse
     <a href="mailto:aa@bb.cc">Mail</a>
 Bild als Link
     <a href="seite2.htm"><img src="mehr.svg" alt="zur Seite 2"></a>
-</htmlcode>
+```
 
 Gesamt-Struktur einer Webseite
 ------------------------------
@@ -481,8 +493,9 @@ Eine HTML Seite hat ein Grundgerüst   aus
 einen `head` und dann einen `body`-Tag.
 Hier am Beispiel von HTML5:
 
+***Grundgerüst eines HTML5 Dokuments***
 
-<htmlcode caption="Grundgerüst eines HTML5 Dokuments">
+```html
 <!DOCTYPE HTML>
 <html>
 <head>
@@ -493,7 +506,7 @@ Hier am Beispiel von HTML5:
     Hier die Tags, die Sie schon kennen
 </body>
 </html>
-</htmlcode>
+```
 
 Achtung: Es kann nur einen head und einen body geben, keine Wiederholungen!
 
@@ -501,7 +514,9 @@ Achtung: Es kann nur einen head und einen body geben, keine Wiederholungen!
 Bei XHTML ist das Grundgerüst etwas komplizierter. Der meta-Tag für die Auswahl des
 Charactersets darf nicht vereinfachten HTML5-Schreibweise angegeben werden.
 
-<htmlcode caption="Grundgerüst eines XHTML Dokuments">
+***Grundgerüst eines XHTML Dokuments***
+
+```html
 <!DOCTYPE html
      PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
@@ -514,7 +529,7 @@ Charactersets darf nicht vereinfachten HTML5-Schreibweise angegeben werden.
      Hier die Tags, die Sie schon kennen.
 </body>
 </html>
-</htmlcode>
+```
 
 Achtung: es kann nur einen head und einen body geben, keine Wiederholungen!
 
@@ -526,6 +541,7 @@ Listen werden mit zwei verschachtelten Tags
 gebaut: der li-Tag für den einzelnen Listen-Punkt, und der ol- oder ul-Tag für die gesamte
 Liste.
 
+```html
     <ul>
         <li>punkti</li>
         <li>punkti</li>
@@ -536,6 +552,7 @@ Liste.
       <li>zwei</li>
       <li>drei</li>
     </ol>
+```
 
 Tabellen
 --------
@@ -544,6 +561,7 @@ Um eine Tabelle zu erzeugen
 müssen Sie die Tags ´table´, ´tr´ (Table Row = Tabellenhzeile) und ´td´ (Table Data)
 richtig ineinander verschachteln
 
+```html
     <table style="border-collapse:collapse;">
       <tr>
         <td>Freitag</td>
@@ -556,11 +574,14 @@ richtig ineinander verschachteln
         <td>lange schlafen</td>
       </tr>
     </table>
+```
 
 Der Rahmen der Tabelle ist normalerweise unsichtbar, mit einer Zeile CSS wird er hier auf
 sichtbar geschalten.
 
+```html
     <style>td {  border:2px #ddd solid; padding: 5px; }</style>
+```
 
 HTML-Tabellen wurden früher in Webseiten für das Layout der
 Seite verwendet, diese Tabellenlayouts sind noch auf älteren Webseiten zu
@@ -574,7 +595,7 @@ Heute verwendet man Tabellen wirklich nur noch zur Darstellung von Tabellen.
 
 
 Weitere Quellen
---------------
+---------------
 
 * [Characters, Symbols and the Unicode Miracle](http://www.youtube.com/watch?v=MijmeoH9LT4) YouTube Video von Computerphile
 * [utf-8](https://de.wikipedia.org/wiki/UTF-8) in der deutschen Wikipedia
