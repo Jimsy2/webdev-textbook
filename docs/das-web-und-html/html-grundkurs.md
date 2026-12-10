@@ -2,42 +2,53 @@
 title: HTML Grundkurs
 order: 30
 ---
-Wir werden HTML die aktuelle Version verwendet. Die wichtigsten HTML-Tags (Links, Bilder,
-Tabellen, Formulare) werden Sie bald auswendig können. Alle Details können Sie Intenet
+Wir werden HTML in der aktuellen Version verwenden. Die wichtigsten HTML-Tags (Links, Bilder,
+Tabellen, Formulare) werden Sie bald auswendig können. Alle Details können Sie im Internet
 nachschlagen.
 
-HTML hat sich in den ca. 20 Jahren seines Bestehens weit entwickelt. Die Version 5 wurde im Jahr 2014 veröffentlicht, danach gab es keine neuen Nummern mehr.
+HTML hat wurde in den vergangenen Jahrzehnten stetig weiter entwickelt. Die Version 5 wurde im Jahr 2014 veröffentlicht, danach sollte es keine neuen Versionsnummern mehr geben.
 
+
+
+In den Jahren davor wurde auch XHTML neben HTML verwendet. Das X von XHTML
+steht für die Kompatibilität mit XML. Die Dateien haben dabei weiterhin die
+Endung .htm oder .html (nur sehr selten oder .xhtm, .xhtml). Im Unterschied zu HTML war
+XHTML strenger in der Schreibweise. Im Web finden Sie sowohl Tutorials zu HTML als
+auch zu XHTML – lassen Sie sich davon nicht verwirren und lernen
+Sie HTML5 bzw. den versionslosen HTML Living Standard.
 
 
 Arbeitsablauf
----------
+-------------
 Der Arbeitsablauf beim Erstellen von HTML ist eine endlose Schleife:
 
 1. Code im Editor eintippen
 2. Abspeichern
 3. Zum Browser wechseln
 4. Neu Laden, das Ergebnis betrachten
-5. meistens: nicht zufrieden mit dem Ergebnis sein, zurück zu 1.
+5. meistens: Nicht zufrieden mit dem Ergebnis sein, daher zurück zu 1.
 
+Es gibt verschiedene Online-Tools, um HTML auszuprobieren:
+
+* [Slowparse](http://toolness.github.com/slowparse/demo/) erklärt die Struktur von HTML, hilft Fehler zu finden
 
 Zeichensatz
 -----------
 
 HTML-Dateien bestehen aus reinem Text, in unserem Falle entweder aus Text im Format
-ISO 8859-1 (Latin-1)  oder im Format utf-8. Mit Latin-1 ist man auf das
-lateineische Alphabet mit westeuropäischen Sonderzeichen beschränkt - man kann
+ISO 8859-1 (Latin-1)  oder im Format UTF-8. Mit Latin-1 ist man auf das
+lateinische Alphabet mit westeuropäischen Sonderzeichen beschränkt - man kann
 im selben Dokument nicht auch grieschische, hebräische, arabische, japanische
-Zeichen darstellen.  Mit utf-8 hat man den gesamten Zeichensatz der Menschheit
-zur Verfügung. Deswegen sollte man immer utf-8 verwenden.
+Zeichen darstellen.  Mit UTF-8 hat man den gesamten Zeichensatz der Menschheit
+zur Verfügung. Deswegen sollte man UTF-8 verwenden.
 
 
 
 ![](/images/das-web-und-html/vscodeutf8.png)
 
 So sieht das in Visual Studio Code aus wenn alles gut läuft:
-VS Code glaubt dass die Datei als utf-8 speichern soll,
-und der meta-tag im HTML Code sagt das auch.
+VS Code glaubt, dass die Datei als UTF-8 gespeichert werden soll,
+was mit dem im HTML Code angegebenen `charset` übereinstimmt.
 
 
 
@@ -49,42 +60,48 @@ die From `&entityname;`
 
 Folgende Character Entities müssen Sie verwenden:
 
-|Gewünschtes Zeichen | Character Entity|
-|:--------:|:-------:|
-| &lt;                 | &amp;lt;  |
-| &gt;                 | &amp;gt;  |
-| &amp;                 | &amp;amp; |
-| "                 | &amp;quot;  |
-| '                 | &amp;apos;  |
+| Zeichen  | HTML-Entity |
+|:--------:|:-----------:|
+| &lt;     | &amp;lt;    |
+| &gt;     | &amp;gt;    |
+| &amp;    | &amp;amp;   |
+| "        | &amp;quot;  |
+| '        | &amp;apos;  |
 {: class="table table-condensed table-bordered" style="width:auto"}
 
 
-Folgende Character Entities gibt es zwar, aber man kann auch einfach die Umlaute und das scharfe ß direkt verwenden:
+Folgende Character Entities sind ein Erbe aus der Zeit vor UTF-8. Heute sollte man einfach die Umlaute und das scharfe ß direkt verwenden:
 
-|Gewünschtes Zeichen | Character Entity|
-|:--------:|:-------:|
-|Ä                  | &amp;Auml;  |
-|ä                  | &amp;auml;  |
-|ß                  | &amp;szlig; |
+| Zeichen  | HTML-Entity |
+|:--------:|:-----------:|
+| ä        | &amp;auml;  |
+| Ä        | &amp;Auml;  |
+| ö        | &amp;ouml;  |
+| Ö        | &amp;ouml;  |
+| ü        | &amp;uuml;  |
+| Ü        | &amp;Uuml;  |
+| ß        | &amp;szlig; |
+| ẞ        | &amp;#7838; |
 {: class="table table-condensed table-bordered" style="width:auto"}
+
 
 HTML-Tags
 ---------
 
-Die gewünschte Formatierung des Textes wird mit HTML-Tags   angegeben
+Die gewünschte Formatierung des Textes wird mit HTML-Tags angegeben
 
 1.  Tags sind zwischen spitzen Klammern eingeschlossen (kleiner-gleich und größer-gleich Zeichen).
-2.  Zu (fast) jedem "Anfangs-Tag" gibt es einen "End-Tag", der sich nur durch
+2.  Zu (fast) jedem "Anfangs-Tag" gibt es einen „End-Tag“, der sich nur durch
 den Schrägstrich vom Anfangs-Tag unterscheidet.  Z. B. `<p>`hier der Absatz`</p>`.
-3.  In einer älterne Version von HTML mussten "alleinstehende" Tags mit einem Schrägstrich am Ende
-geschrieben werden:  `<br />` Heute schreibt man diesen Tag als `<br>`
-4.  Bei HTML ist die Groß- oder Kleinschreibung egal.
+3.  Nur für XHTML mussten "alleinstehende" Tags mit einem Schrägstrich am Ende
+geschrieben werden:  `<br />`. Das Leerzeichen vor dem Schrägstrich erhöhte dabei die Erkennung durch ältere Webbrowser. In HTML5 schreibt man diesen Tag (wieder) als `<br>`
+4.  In XHTML wurden Tags immer klein geschrieben, bei HTML ist  die Groß- oder Kleinschreibung egal.
 
 
 Whitespace
----------
+----------
 
-Sogenannter "whitespace" - das sind mehrere Leerzeichen,
+Sogenannter „whitespace“ - das sind mehrere Leerzeichen,
 Tabulatoren und Zeilenumbrüche hintereinander – wird vom Browser völlig ignoriert. Ob Sie
 also in Ihrer HTML-Datei ein Leerzeichen oder 7 Leerzeilen einfügen macht keinen
 Unterschied. (gar kein Leerzeichen oder ein Leerzeichen macht schon einen Unterschied)
@@ -113,9 +130,9 @@ durchführt, um den Text im vorhandenen Platz optimal darzustellen.
 Attribute
 ---------
 
-Manche Tags können Attribute enthalten. Ein Beispiel ist der Tag `<img>` der ein
+Manche Tags können Attribute enthalten. Ein Beispiel ist der Tag `<img>` (von Image) der ein
 Bild  in die Seite einfügt. Die wichtigsten Attribute von
-`<img>` sind `src`   (von Source = Quelle),  `alt`     (Alternative
+`<img>` sind `src` (von Source = Quelle), `alt` (Alternative
 Darstellung, Ersatztext), und `loading`.
 
 * `loading="eager"` - das Bild wird auf jeden Fall sofort geladen
@@ -128,29 +145,27 @@ Darstellung, Ersatztext), und `loading`.
 Es ist egal, in welcher Reihenfolge Sie die Attribute schreiben.
 
 Der Wert eines Attributes wird in Anführungszeichen geschrieben.
-Wenn man keine Anführungszeichen schreibt, endet der Wert beim nächsten Leerzeichen
+Wenn man keine Anführungszeichen schreibt (nicht erlauft in XHTML), endet der Wert beim nächsten Leerzeichen
 oder beim Ende des Tags:
 
 <htmlcode>
-<img alt="Das ist neu!" src="neu.svg">
+<img alt="Das ist neu!" src=neu.svg>
 
 
 
 __|__
 <img
-  src=neu.svg
+  src="neu.svg"
   alt="Das ist Neu!">
 </htmlcode>
 
-ACHTUNG: ein häufiger Fehler ist es, das zweite Anführungszeichen zu vergessen:
+ACHTUNG! Ein häufiger Fehler ist es, das zweite Anführungszeichen zu vergessen.
 
 <htmlcode>
-  <img alt="Das ist neu!" src="neu.svg>
+  <img alt="Das ist neu!" src=\"neu.svg width=400>
   Hier wäre noch Text
   <strong>aber er wird jetzt nicht mehr angezeigt!</strong>
 </htmlcode>
-
-
 
 
 
@@ -164,6 +179,8 @@ So soll das Web funktionieren.
 
 Probleme mit nicht kompatiblen Seiten kann man auf [webcompat](https://webcompat.com/) melden.
 
+
+
 ### Unbekannte Attribute
 
 
@@ -171,7 +188,7 @@ Neue Attribute Tags, die z. B. ein
 Browser nicht erkennt, sind zu ignorieren – es gibt
 **keine Fehlermeldungen**!
 
-Das Attribut bli, welches nicht zu HTML gehört, also kein Browser kennt, wird wie andere
+Das Attribut `bli`, welches nicht zu HTML gehört, also kein Browser kennt, wird wie andere
 unbekannte Attribute einfach ignoriert.
 
 
@@ -316,12 +333,12 @@ Eine <strong>sehr wichtige</strong> Sache     (stark betont, meist fett)
 und eine <em>interessante</em> Sache.         (betont, meist kursiv)
 </htmlcode>
 
-§
 
-Physische Tags geben die genaue Darstellung vor. Heute sind sie
-durch Stylesheets
-vollständig ersetzt, und sollte möglichst nicht mehr verwendet werden. Sie werden
-diese Tag in „alten“ Dokumenten aber noch finden:
+
+Physische Tags geben die genaue Darstellung vor. Heute werden stattdessen Stylesheets-Regeln
+verwendet, und sollte möglichst nicht mehr verwendet werden. Sie werden
+diese Tag vor allem in „alten“ Dokumenten aber noch finden:
+
 
 <htmlcode caption="veraltete Tags zum formatieren von Text">
 Eine <b>fette</b> Sache                      (VERALTET!)
@@ -330,13 +347,14 @@ Eine <i>schräge</i> Sache                    (VERALTET!)
 <font color="red">rot</font>                 (VERALTET!)
 </htmlcode>
 
+Heute verwendet man CSS im `style`-Attribut statt dessen.  Das lernen wir später.
 
 
 Bilder
 ------
 
 Bilder werden in separaten Dateien gespeichert, in der HTML-Datei erfolgt nur ein Verweis
-auf die Datei des Bildes.  Als Attribut src   im img-Tag können Sie eine
+auf die Datei des Bildes. Als Attribut `src` im `img`-Tag können Sie eine
 absolute oder relative URL angeben:
 
 <htmlcode caption="Bilder">
@@ -351,7 +369,7 @@ absolute oder relative URL angeben:
 </htmlcode>
 
 Für Blinde, Suchmaschinen, Browser die keine Bilder darstellen können, u.s.w. gibt man für
-jedes Bild einen Alternativtext  (Attribut alt ) an. Mit dem Firefox AddOn
+jedes Bild einen Alternativtext (Attribut `alt`) an. Mit dem Firefox AddOn
 „Web Developer“ kann man testen wie die Seite mit ALT statt Bildern aussieht.
 Abbildung 10 zeigt die Verwendung dieses Features am Beispiel eines Wetterberichts.
 
@@ -368,18 +386,34 @@ unterstützt:
 Vektor-Format, das Bild kann beliebig groß oder klein dargestellt werden. Sehr beliebt für Icons, siehe auch [iconssear.ch](https://iconsear.ch/)
 
 
-### gif
+### GIF
 
 ![Beispiel für ein gif Bild: Animation](/images/das-web-und-html/example-gif.gif)
 
 (Bild: Internet Meme, Quelle unbekannt)
 
-Das gif format ist sehr eingeschränkt: Es kann nur eine
-palette von 255 Farben plus einer Transparenz-Farbe darstellen. Ein „animiertes
+Das gif format ist sehr eingeschränkt: Es kann nur eine 
+Palette von 255 Farben plus einer Transparenz-Farbe (kein Alpha). Ein „animiertes
 Gif“ enthält mehrere Bilder, die der Reihe nach angezeigt werden.
 
 Heute werden statt des animierten gifs Videos verwendet, damit erreicht
-man eine kleiner Dateigröße.
+man eine kleinere Dateigrößen.
+Wurde früher für Bilder mit klaren Kanten, einfärbigen Flächen, wenigen
+Farben verwendet, z. B. Comics, Logos.  Das macht man heute mit SVG.
+So bleiben nur die animierten gifs als Anwendungfall, und selbst durch
+animierte png oder durch Video ersetzt.
+
+### APNG (Animated PNG)
+
+Animated PNG ist Ersatz für animated GIF. Technisch wird APNG heute von allen großen 
+Webbrowsern unterstützt und bietet gegenüber GIF große Vorteile: 24-Bit-Farben und echte 
+Teiltransparenz (8-Bit-Alpha-Kanal), während Programme ohne APNG-Unterstützung einfach 
+das erste Bild als normales PNG anzeigen.
+Allerdings haben Formate wie WebP und AVIF eine effizientere Kompression und werden 
+besser oder vergleichbar gut von Browsern unterstützt.
+
+![Beispiel für ein animiertes png Bild: Animation](/images/das-web-und-html/example-apng.apng)
+
 
 ### jpg, webp, avif
 
@@ -387,24 +421,39 @@ man eine kleiner Dateigröße.
 
 (Bild von [Michael Gäbler und AzaToth](https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_small_gradual_decrease_of_quality.png), CC-SA)
 
-Ein jpeg kann Millionen von Farben darstellen, bietet variable Kompression aber keine Transparenz.
+Millionen von Farben, variable Kompression, keine Transparenz.
 Besonders geeignet für Bilder mit Farbverläufen, z. B. Photos.
 
 In Wirklichkeit würde man die Kompressionsrate nicht so extrem hoch
 setzen wie im linken Drittel des Bildes.
 
+Die Variante "progressive jpg" macht die Wartezeit beim Laden des Bildes bei langsamer Internetverbindung interessanter, indem die Darstellung mit dem Ladefortschritt immer detailierter wird.
+
 Heute ist jpeg nicht mehr relevant, statt dessen werden webp oder avif verwenden.
 Sie haben die gleichen Stärken wie jpg, komprimieren aber noch besser
 und können auch alpha Transparenz und Animation.
 
+### png
+
+![Beispiel für ein PNG Bild: Würfel mit Alpha-Transparnz](/images/das-web-und-html/example-png.png)
+
+(Bild von [Ed g2s](https://commons.wikimedia.org/wiki/File:PNG_transparency_demonstration_1.png), CC-SA)
+Weniger Kompression als JPG, aber Alpha-Transparenz.
 
 
 ### Weitere Formate
 
 Es gibt noch viele weitere Bildformate die im Web benutzt werden können - mit etwas Aufwand.
-Aber für den Anfang reichen svg und webp aus. Diese Formate werden sicher von allen
+Aber für den Anfang reichen svg, jpg und png aus. Diese Formate werden sicher von allen
 Browsern unterstützt.
 
+Ziel ist es, ein Format auszuwählen, bei dem das Bild wenig an Qualität verliert, und die
+Dateigröße möglichst gering ist.
+
+Weitere Arten Bilder zu erstellen werden wir später genauer betrachten: Mit
+responsive images kann man verschieden große Bilder für verschiedene
+Ausgabegeräte anbieten. Mit dem
+canvas-Tag und Javascript kann man Bilder zeichnen.
 
 
 Links
@@ -429,8 +478,9 @@ Gesamt-Struktur einer Webseite
 
 Eine HTML Seite hat ein Grundgerüst   aus
 `DOCTYPE`, `html`, `head` und `body`. Der erste Tag ist der `DOCTYPE`. Es folgt der `html`-Tag. Innerhalb des `html`-Tags gibt es erst
-einen `head` und dann einen `body`-Tag – nicht mehr und nicht weniger.
+einen `head` und dann einen `body`-Tag.
 Hier am Beispiel von HTML5:
+
 
 <htmlcode caption="Grundgerüst eines HTML5 Dokuments">
 <!DOCTYPE HTML>
@@ -445,13 +495,34 @@ Hier am Beispiel von HTML5:
 </html>
 </htmlcode>
 
+Achtung: Es kann nur einen head und einen body geben, keine Wiederholungen!
+
+
+Bei XHTML ist das Grundgerüst etwas komplizierter. Der meta-Tag für die Auswahl des
+Charactersets darf nicht vereinfachten HTML5-Schreibweise angegeben werden.
+
+<htmlcode caption="Grundgerüst eines XHTML Dokuments">
+<!DOCTYPE html
+     PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Eine Webseite</title>
+</head>
+<body>
+     Hier die Tags, die Sie schon kennen.
+</body>
+</html>
+</htmlcode>
 
 Achtung: es kann nur einen head und einen body geben, keine Wiederholungen!
+
 
 Listen
 ------
 
-Listen   werden mit zwei verschachtelten Tags
+Listen werden mit zwei verschachtelten Tags
 gebaut: der li-Tag für den einzelnen Listen-Punkt, und der ol- oder ul-Tag für die gesamte
 Liste.
 
@@ -469,8 +540,8 @@ Liste.
 Tabellen
 --------
 
-Um eine Tabelle   zu erzeugen
-müssen Sie die Tags ´table´, ´tr´ (Table Row = Tabellenzeile) und ´td´ (Table Data)
+Um eine Tabelle zu erzeugen
+müssen Sie die Tags ´table´, ´tr´ (Table Row = Tabellenhzeile) und ´td´ (Table Data)
 richtig ineinander verschachteln
 
     <table style="border-collapse:collapse;">
@@ -491,7 +562,7 @@ sichtbar geschalten.
 
     <style>td {  border:2px #ddd solid; padding: 5px; }</style>
 
-HTML-Tabellen wurden früher in Webseiten für das Layout   der
+HTML-Tabellen wurden früher in Webseiten für das Layout der
 Seite verwendet, diese Tabellenlayouts sind noch auf älteren Webseiten zu
 finden.  Dazu noch ein Literaturhinweis:
 
@@ -507,4 +578,3 @@ Weitere Quellen
 
 * [Characters, Symbols and the Unicode Miracle](http://www.youtube.com/watch?v=MijmeoH9LT4) YouTube Video von Computerphile
 * [utf-8](https://de.wikipedia.org/wiki/UTF-8) in der deutschen Wikipedia
-
