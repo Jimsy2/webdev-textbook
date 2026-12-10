@@ -17,7 +17,7 @@ Nach ersten technischen Versuchen in den 1970er Jahren
 wurden in den 1980er Jahren zunächst Computer an US-amerikanischen Hochschulen angeschlossen.
 Anschließend wurden auch Hochschulen weltweit angeschlossen.
 
-![Karte des ARPA-Netzwerks im Jahre 1973 (public domain)](/images/das-web-und-html/arpanet.jpg)
+![Karte des ARPA-Netzwerks im Jahre 1973 (public domain)](images/arpanet@2x.webp)
 
 Ab Anfang der 1990er Jahre erhielten auch andere Organisationen, Firmen und Privatpersonen
 Zugang.   2025 haben weltweit mehr als die Hälfte aller Menschen Zugang zum Internet.
@@ -37,23 +37,23 @@ Es gibt sehr viele verschiedene Webbrowser. Die folgende Abbildung zeigt vier da
 mit grafischer Oberflächen stark zur Verbreitung des World Wide Web beigetragen hat,  und
 die Browser Opera,   Firefox  und Chrome (in Versionen aus verschiedenen Jahren).
 
-![Webbrowser: Mosaic (1993), Opera(2004), Firefox(2021) und Chrome(2021)](/images/das-web-und-html/browsers.png)
+![Webbrowser: Mosaic (1993), Opera(2004), Firefox(2021) und Chrome(2021)](images/browsers.webp)
 
-§
+
 
 Alle eben erwähnten Browser haben gemeinsam, dass sie auf einem Computer mit Monitor oder
 einem Laptope eingesetzt werden.
 Es gibt aber auch „exotischere“ Browser. Die nächste Abbildung zeigt den Browser Lynx, der nur Text, aber keine Bilder darstellt. Daneben sehen Sie eine […]
 Die „Braille-Ausgabezeile“ ist ein Gerät, das eine Zeile Text in Blindenschrift übersetzt. Dieses Gerät wird heute kaum noch benutzt. Stattdessen wird die Anzeige des Computers von einer AI-Stimme vorgelesen.
 
-![Text-Only Browser "lynx" und Braille Ausgabegerät](/images/das-web-und-html/anderebrowser.png)
+![Text-Only Browser "lynx" und Braille Ausgabegerät](images/anderebrowser.webp)
 
-§
+
 
 Seit ca 2017 werden mehr Webbrowser auf Smartphones als Webbrowser auf Computern benutzt. Achtung: das Diagramm
 zeigt den Anteil, die absolute Zahl ist gestiegen.
 
-![Anteil Desktop-Mobile-Tablet laut StatsCounter](../images/das-web-und-html/statcounter2009-2025.png)
+![Anteil Desktop-Mobile-Tablet laut StatsCounter](images/statcounter2009-2025.webp)
 
 Statistik von [StatsCounter](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide/#monthly-200901-202509)
 
@@ -61,7 +61,7 @@ Auch auf Android-Smartphones gibt es die verschiedenen Browser: Chrome, Firefox,
 ein Monopol für Safari: Es gibt zwar andere Browser, aber sie müssen alle dieselbe Software für
 die Darstellung, die "Rendering Engine" verwenden. (Stand Sommer 2025)
 
-![Browser auf Smartphones, 2010](../images/das-web-und-html/browser-am-smartphone.jpg)
+![Browser auf Smartphones, 2010](images/browser-am-smartphone.webp)
 
 
 
@@ -74,7 +74,7 @@ Eine Webseite kann – im Gegensatz zu einer Seite in einem Buch – beliebig la
 die Seite zu groß / zu lang für das Browser-Fenster, dann erscheint ein Scrollbalken
 mit dem man den Rest der Seite erreichen kann, wie in der nächsten Abbildung gezeigt.
 
-![Ein Browser zeigt eine lange Webseite an](../images/das-web-und-html/lange-seite.png)
+![Ein Browser zeigt eine lange Webseite an](images/lange-seite.webp)
 
 
 Website
@@ -85,7 +85,7 @@ dem englischen Wort Website. Eine Website besteht aus mehreren
 Webseiten, die zusammen gehören und untereinander verlinkt sind.
 Achtung: es gibt kein Wort <strike>Webside</strike>.
 
-![Vier Webseiten die zur selben website gehören](../images/das-web-und-html/website.png)
+![Vier Webseiten die zur selben website gehören](images/website.webp)
 
 
 Webseite und HTML
@@ -98,7 +98,7 @@ oder mit Ctrl+Shift+I oder Command+Option+I (auf Mac):
 In diesem Bild sieht man einen Teil einer Webseite, und darunter, in den
 Developer Tools, den entsprechenden HTML Code:
 
-![](/images/das-web-und-html/html-devtools.png)
+![](images/html-devtools.webp)
 
 Webserver
 ---------
@@ -113,7 +113,7 @@ Betriebssystemen laufen:
 * Apache Webserver ("a patchy webserver")
 * nginx ("Engine X")
 
-![Logo der webserver Apache und nginx](../images/das-web-und-html/server.png)
+![Logo der webserver Apache und nginx](images/server.webp)
 
 
 URL
@@ -134,7 +134,7 @@ Diese URL zerfällt in 4 Teile:
 `c5164` Textmarke innerhalb des Dokuments – wird vom Browser interpretiert wenn das Dokument dargestellt wird
 
 
-§
+
 
 Eine URL mit Parametern:
 
@@ -150,7 +150,7 @@ an die URL angefügt.
 | oe        | utf-8 |
 
 
-§
+
 
 HTTP ist nicht das einzig mögliche Schema, hier ein paar weitere Beispiele:
 
@@ -161,14 +161,14 @@ HTTP ist nicht das einzig mögliche Schema, hier ein paar weitere Beispiele:
 %3e%3cpath d='M22 38V51L32 32l19-19v12C44 26 43 10 38 0 52 15 49 39 22 38z'/%3e
 %3c/svg%3e
 
-§
+
 
 Das war nur eine informelle Darstellung der Syntax einer URL. Die ganze Wahrheit
 findest du im Dokument [RFC 1738](https://www.w3.org/Addressing/rfc1738.txt).
 
 
 Client und Server
--------------
+-----------------
 
 Die Begriffe Client und Server werden in einem Computernetzwerk verwendet,
 wenn zwei Computer in unterschiedlichen Rollen miteinander Daten austauschen.
