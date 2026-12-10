@@ -6,7 +6,8 @@ Die OWASP Top 10 2025: Vollständige Aufschlüsselung
 A01: Broken Access Control
 Was es ist
 
-Fehler bei der Durchsetzung von Richtlinien, die verhindern, dass Nutzende außerhalb ihrer vorgesehenen Berechtigungen handeln – was zu unbefugtem Zugriff führt.
+Fehler bei der Durchsetzung von Richtlinien, die verhindern, dass Nutzende außerhalb ihrer 
+vorgesehenen Berechtigungen handeln – was zu unbefugtem Zugriff führt.
 Auswirkungen auf das System
 
     Unbefugte Informationsoffenlegung
@@ -24,7 +25,8 @@ Relevante CWEs
 A02: Security Misconfiguration
 Was es ist
 
-Systeme, Applikationen oder Cloud-Services, die aus Security-Perspektive fehlerhaft konfiguriert sind.
+Systeme, Applikationen oder Cloud-Services, die aus Security-Perspektive fehlerhaft 
+konfiguriert sind.
 Auswirkungen auf das System
 
     Offenlegung sensibler Informationen durch Fehlermeldungen
@@ -42,7 +44,8 @@ Relevante CWEs
 A03: Software Supply Chain Failures
 Was es ist
 
-Ausfälle oder Kompromittierungen beim Erstellen, Verteilen oder Aktualisieren von Software – durch Schwachstellen oder böswillige Änderungen in Dependencies, Tools oder Build-Prozessen.
+Ausfälle oder Kompromittierungen beim Erstellen, Verteilen oder Aktualisieren von Software – 
+durch Schwachstellen oder böswillige Änderungen in Dependencies, Tools oder Build-Prozessen.
 Auswirkungen auf das System
 
     Kompromittierte Packages, die Backdoors einschleusen
@@ -59,7 +62,8 @@ Relevante CWEs
 A04: Cryptographic Failures
 Was es ist
 
-Fehler im Zusammenhang mit fehlender Kryptographie, unzureichend starker Kryptographie, Leaking von kryptographischen Schlüsseln und verwandten Fehlern.
+Fehler im Zusammenhang mit fehlender Kryptographie, unzureichend starker Kryptographie, Leaking 
+von kryptographischen Schlüsseln und verwandten Fehlern.
 Auswirkungen auf das System
 
     Offenlegung sensibler Daten (Passwörter, Kreditkarten, Gesundheitsdaten)
@@ -76,7 +80,8 @@ Relevante CWEs
 A05: Injection
 Was es ist
 
-Systemschwachstellen, die es Angreifenden ermöglichen, Schadcode oder -befehle (SQL, NoSQL, OS-Befehle, LDAP usw.) in Programme einzuschleusen.
+Systemschwachstellen, die es Angreifenden ermöglichen, Schadcode oder -befehle (SQL, NoSQL, 
+OS-Befehle, LDAP usw.) in Programme einzuschleusen.
 Auswirkungen auf das System
 
     Datenverlust oder -korruption durch SQL-Injection
@@ -94,7 +99,8 @@ Relevante CWEs
 A06: Insecure Design
 Was es ist
 
-Schwächen im Design, die verschiedene Fehler repräsentieren – ausgedrückt als fehlendes oder unwirksames Kontrolldesign. Architekturelle Mängel statt Implementierungs-Bugs.
+Schwächen im Design, die verschiedene Fehler repräsentieren – ausgedrückt als fehlendes oder 
+unwirksames Kontrolldesign. Architekturelle Mängel statt Implementierungs-Bugs.
 Auswirkungen auf das System
 
     Schwache Passwort-Reset-Flows
@@ -112,7 +118,8 @@ Relevante CWEs
 A07: Authentication Failures
 Was es ist
 
-Schwachstellen, die es Angreifenden ermöglichen, Systeme dazu zu bringen, ungültige oder fehlerhafte Identitäten als legitim zu erkennen.
+Schwachstellen, die es Angreifenden ermöglichen, Systeme dazu zu bringen, ungültige oder 
+fehlerhafte Identitäten als legitim zu erkennen.
 Auswirkungen auf das System
 
     Account-Übernahme und Credential Stuffing
@@ -130,7 +137,8 @@ Relevante CWEs
 A08: Software or Data Integrity Failures
 Was es ist
 
-Code und Infrastruktur, die nicht verhindern, dass ungültiger oder nicht vertrauenswürdiger Code/Daten als vertrauenswürdig und valide behandelt werden.
+Code und Infrastruktur, die nicht verhindern, dass ungültiger oder nicht vertrauenswürdiger 
+Code/Daten als vertrauenswürdig und valide behandelt werden.
 Auswirkungen auf das System
 
     Unsignierte Updates, die Schadcode-Injection ermöglichen
@@ -166,7 +174,8 @@ Relevante CWEs
 A10: Mishandling of Exceptional Conditions
 Was es ist
 
-Programme, die ungewöhnliche und unvorhersehbare Situationen nicht verhindern, erkennen und darauf reagieren – was zu Abstürzen, unerwartetem Verhalten oder Schwachstellen führt.
+Programme, die ungewöhnliche und unvorhersehbare Situationen nicht verhindern, erkennen und 
+darauf reagieren – was zu Abstürzen, unerwartetem Verhalten oder Schwachstellen führt.
 Auswirkungen auf das System
 
     Informationsoffenlegung durch zu detaillierte Fehlermeldungen
