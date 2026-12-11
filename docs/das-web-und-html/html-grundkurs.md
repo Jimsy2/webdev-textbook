@@ -102,8 +102,8 @@ Zur Strukturierung von Texten (und anderen Objekten) werden HTML-Tags verwendet.
 
 0. HTML-Elemente werden durch Tags begrenzt (umklammert).
 1. Tags beginnen mit einem Kleiner-als-Zeichen und enden mit einem Größer-als-Zeichen,
-   welche das Tag samt Attributen wie spitzen Klammern umschließen. Z. B. `<title>`
-2. Es gibt leere Elemente ohne End-Tag, z. B. <br>, <img>, <hr>, <meta>,
+   die das Tag samt Attributen wie spitzen Klammern umschließen. Z. B. `<title>`
+2. Es gibt leere Elemente ohne End-Tag, z. B. `<br>`, `<img>`, `<meta>`,
    die kein schließendes Tag haben.
 4. Die meisten Elemente haben jedoch ein *Anfangs-Tag* und ein *End-Tag*. Das *End-Tag* unterscheidet sich nur durch
    einen Schrägstrich vom Anfangs-Tag.  Z. B. `<p>` Anfang und Ende `</p>`.
@@ -174,7 +174,7 @@ oder beim Ende des Tags:
 ACHTUNG! Ein häufiger Fehler ist es, das zweite Anführungszeichen zu vergessen.
 
 ```html
-  <img alt="Das ist neu!" src=\"neu.svg width=400>
+  <img alt="Das ist neu!" src="neu.svg width=400>
   Hier wäre noch Text
   <strong>aber er wird jetzt nicht mehr angezeigt!</strong>
 ```
@@ -440,14 +440,14 @@ besser oder vergleichbar gut von Browsern unterstützt.
 (Bild von [Michael Gäbler und AzaToth](https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_small_gradual_decrease_of_quality.png), CC-SA)
 
 Millionen von Farben, variable Kompression, keine Transparenz.
-Besonders geeignet für Bilder mit Farbverläufen, z. B. Photos.
+Besonders geeignet für Bilder mit Farbverläufen, z. B. Fotos.
 
 In Wirklichkeit würde man die Kompressionsrate nicht so extrem hoch
 setzen wie im linken Drittel des Bildes.
 
 Die Variante "progressive jpg" macht die Wartezeit beim Laden des Bildes 
 bei langsamer Internetverbindung interessanter, indem die Darstellung mit 
-dem Ladefortschritt immer detailierter wird.
+dem Ladefortschritt immer detaillierter wird.
 
 JPEG/JFIF verliert zunehmend an Relevanz. Stattdessen werden WEBP oder AVIF verwendet.
 Sie haben die gleichen Stärken wie JPG, komprimieren aber besser
@@ -522,7 +522,7 @@ Achtung: Es kann nur einen head und einen body geben, keine Wiederholungen!
 
 
 Bei XHTML ist das Grundgerüst etwas komplizierter. Der meta-Tag für die Auswahl des
-Charactersets darf nicht vereinfachten HTML5-Schreibweise angegeben werden.
+Charactersets darf nicht in der vereinfachten HTML5-Schreibweise angegeben werden.
 
 ***Grundgerüst eines XHTML Dokuments***
 
@@ -553,8 +553,8 @@ Liste.
 
 ```html
     <ul>
-        <li>punkti</li>
-        <li>punkti</li>
+        <li>Punkt</li>
+        <li>Punkt</li>
     </ul>
 
     <ol>
@@ -587,7 +587,7 @@ richtig ineinander verschachteln
 ```
 
 Der Rahmen der Tabelle ist normalerweise unsichtbar, mit einer Zeile CSS wird er hier auf
-sichtbar geschalten.
+sichtbar geschaltet.
 
 ```html
     <style>td {  border:2px #ddd solid; padding: 5px; }</style>
