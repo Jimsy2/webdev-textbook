@@ -95,20 +95,23 @@ Folgende Character Entities sind ein Erbe aus der Zeit vor UTF-8. Mit UTF-8 soll
 <!-- {: class="table table-condensed table-bordered" style="width:auto"} -->
 
 
-HTML-Tags
----------
+HTML-Elemente und Tags
+----------------------
 
 Zur Strukturierung von Texten (und anderen Objekten) werden HTML-Tags verwendet.
 
+0. HTML-Elemente werden durch Tags begrenzt (umklammert).
 1. Tags beginnen mit einem Kleiner-als-Zeichen und enden mit einem Größer-als-Zeichen,
    welche das Tag samt Attributen wie spitzen Klammern umschließen. Z. B. `<title>`
-2. Zu fast jedem „Anfangs-Tag“ gibt es einen „End-Tag“, das sich nur durch
-   einen Schrägstrich vom Anfangs-Tag unterscheidet.  Z. B. `<p>`hier der Absatz`</p>`.
+2. Es gibt leere Elemente ohne End-Tag, z. B. <br>, <img>, <hr>, <meta>,
+   die kein schließendes Tag haben.
+4. Die meisten Elemente haben jedoch ein *Anfangs-Tag* und ein *End-Tag*. Das *End-Tag* unterscheidet sich nur durch
+   einen Schrägstrich vom Anfangs-Tag.  Z. B. `<p>` Anfang und Ende `</p>`.
    Das Ganze ist ein HTML-Element. Im Beispiel ein Absatz (engl. *paragraph*). 
-3. Nur für XHTML mussten „alleinstehende“ Tags mit einem Schrägstrich am Ende
+5. Nur für XHTML mussten „alleinstehende“ Tags mit einem Schrägstrich am Ende
    geschrieben werden:  `<br />`. Das Leerzeichen vor dem Schrägstrich erhöhte dabei die Erkennung 
    durch ältere  Webbrowser. In HTML5 schreibt man diesen Tag (wieder) als `<br>`.
-4. In XHTML wurden Tags immer klein geschrieben, bei HTML wird die Groß-/Kleinschreibung 
+6. In XHTML wurden Tags und Attribute immer klein geschrieben, bei HTML wird die Groß-/Kleinschreibung 
    im Tag-Namen nicht unterschieden.
 
 
@@ -119,7 +122,7 @@ Sogenannte „Whitespace Character“ – das sind Leerzeichen, Tabulatoren und 
 werden vom Browser nicht 1:1 wie eingegeben dargestellt, sondern zusammengefasst, wenn
 es mehrere hintereinander sind oder ignoriert, wenn sie sich am Anfang oder Ende eines
 Elementes befinden. 
-Ob Sie also in Ihrern Text ein Leerzeichen oder 7 Leerzeilen einfügen macht keinen
+Ob Sie also in Ihren Text ein Leerzeichen oder 7 Leerzeilen einfügen macht keinen
 Unterschied (gar kein Leerzeichen oder ein Leerzeichen macht schon einen Unterschied).
 Die folgenden beiden Elemente sind also äquivalent:
 
@@ -181,7 +184,8 @@ Kompatibilität
 --------------
 
 Jeder Browser (egal ob Chrome, Firefox, Safari, Microsoft Internet Explorer, Opera,...) kann
-jedes HTML-Dokument darstellen. Mit jedem Editor (egal ob Notepade, vim, WebStorm, VS Code,... ) kann jedes HTML-Dokument bearbeitet werden.
+jedes HTML-Dokument darstellen. Mit jedem Editor (egal ob Notepad, Vim, WebStorm, VS Code,... ) 
+kann jedes HTML-Dokument bearbeitet werden.
 
 So soll das Web funktionieren.
 
@@ -364,8 +368,8 @@ Dokumenten häufig finden:
 Heute verwendet man CSS im `style`-Attribut statt dessen.  Das lernen wir später.
 
 
-Bilder
-------
+Bilder und Bildformate
+----------------------
 
 Bilder werden in separaten Dateien gespeichert, in der HTML-Datei erfolgt nur ein Verweis
 auf die Datei des Bildes. Als Attribut `src` im `img`-Tag können Sie eine
@@ -385,21 +389,19 @@ absolute oder relative URL angeben:
 ```
 
 Für Blinde, Suchmaschinen, Browser die keine Bilder darstellen können, u.s.w. gibt man für
-jedes Bild einen Alternativtext (Attribut `alt`) an. Mit dem Firefox AddOn
-„Web Developer“ kann man testen wie die Seite mit ALT statt Bildern aussieht.
+jedes Bild einen Alternativtext (Attribut `alt`) an. Mit den Entwicklertools 
+moderner Webbrowser kann man testen wie die Seite mit Alt-Texten statt Bildern aussieht.
 Abbildung 10 zeigt die Verwendung dieses Features am Beispiel eines Wetterberichts.
-
 
 ![Abbildung 10: Wetterbericht mit Bildern und ohne Bilder (nur ALT-Texte)](images/wetter-alt.webp)
 
-Als Datenformate für <img>-Bilder werden ein Vektor-Format und drei Pixel-Formate von vielen Browsern
-unterstützt:
+Als Datenformate für <img>-Bilder werden von Browsern ein Vektor-Format und viele Raster-Formate unterstützt:
 
-### svg
+### SVG
 
 ![Beispiel für ein SVG Bild: rechteck und kreis](images/example-svg.svg)
 
-Vektor-Format, das Bild kann beliebig groß oder klein dargestellt werden. Sehr beliebt für Icons, siehe auch [iconssear.ch](https://iconsear.ch/)
+Vektor-Format, das Bild kann beliebig groß oder klein dargestellt werden. Sehr beliebt für Icons, siehe auch [Icon Search](https://iconsear.ch/)
 
 
 ### GIF
@@ -443,7 +445,9 @@ Besonders geeignet für Bilder mit Farbverläufen, z. B. Photos.
 In Wirklichkeit würde man die Kompressionsrate nicht so extrem hoch
 setzen wie im linken Drittel des Bildes.
 
-Die Variante "progressive jpg" macht die Wartezeit beim Laden des Bildes bei langsamer Internetverbindung interessanter, indem die Darstellung mit dem Ladefortschritt immer detailierter wird.
+Die Variante "progressive jpg" macht die Wartezeit beim Laden des Bildes 
+bei langsamer Internetverbindung interessanter, indem die Darstellung mit 
+dem Ladefortschritt immer detailierter wird.
 
 JPEG/JFIF verliert zunehmend an Relevanz. Stattdessen werden WEBP oder AVIF verwendet.
 Sie haben die gleichen Stärken wie JPG, komprimieren aber besser
@@ -564,7 +568,7 @@ Tabellen
 --------
 
 Um eine Tabelle zu erzeugen
-müssen Sie die Tags `table`, `tr` (Table Row = Tabellenhzeile) und `td` (Table Data)
+müssen Sie die Tags `table`, `tr` (Table Row = Tabellenzeile) und `td` (Table Data)
 richtig ineinander verschachteln
 
 ```html
