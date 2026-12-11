@@ -7,8 +7,8 @@ Tabellen, Formulare) werden Sie bald auswendig können. Alle Details können Sie
 nachschlagen.
 
 HTML wurde in den vergangenen Jahrzehnten stetig weiterentwickelt. Die Version 5 wurde im
-Jahr 2014 veröffentlicht. Danach gab noch HTML 5.1 (2016) und 5.2 (2017) als W3C-Empfehlungen –
-seit 2021 pflegt das W3C den „WHATWG HTML Living Standard“ (ohne neue Versionsnummern). 
+Jahr 2014 veröffentlicht. Danach gab es noch HTML 5.1 (2016) und 5.2 (2017) als W3C-Empfehlungen –
+spätestens seit 2019 ist „HTML Living Standard“ (ohne neue Versionsnummer) maßgeblich. 
 
 
 In den Jahren davor wurde auch XHTML neben HTML verwendet. Das X von XHTML
@@ -44,11 +44,11 @@ ISO 8859-1 (Latin-1) oder UTF-8. Mit Latin-1 ist man auf das
 lateinische Alphabet mit westeuropäischen Sonderzeichen beschränkt – man kann
 im selben Dokument nicht auch griechische, hebräische, arabische oder japanische
 Zeichen darstellen.
-Mit ISO-Latin-15 wurde unter anderem das selten benutzte ¤ (`&#xA4;`) durch das damals neue 
-Euro-Währungszeichen `€` ersetzt, was zeigt, wie eng die Grenzen älterer 8-Bit-Zeichensätze 
-gesteckt waren, wenn neue Zeichen hinzukommen sollten.
-Mit UTF-8 hat man solche Probleme gelöst und fast alle Zeichen der Welt zur Verfügung. Deswegen 
-sollte man UTF-8 bevorzugen.
+Latin-15 hat Latin-1 als Vorlage. Dort wurde unter anderem der Code des selten benutzten `¤` 
+(`&#xA4;`) dem damals neuen Euro-Währungszeichen `€` zugewiesen. Die Notwendigkeit Zeichen aus der 
+Codiertabelle zu entfernen, um neue aufnehmen zu können, zeigt die engen Grenzen alter 8-Bit-Zeichensätze.
+Mit UTF-8 bleiben die Codes für die Zeichen immer gleich und man hat Codepunkte für fast alle 
+Zeichen der Welt zur Verfügung. Deswegen sollte man UTF-8 bevorzugen.
 
 ![](images/vscodeutf8.webp)
 
