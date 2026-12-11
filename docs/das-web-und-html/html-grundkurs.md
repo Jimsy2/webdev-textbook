@@ -39,14 +39,16 @@ Es gibt verschiedene Online-Tools, um HTML auszuprobieren:
 Zeichensatz
 -----------
 
-HTML-Dateien bestehen aus reinem Text, in unserem Fall entweder aus Text im Format
-ISO 8859-1 (Latin-1) oder im Format UTF-8. Mit Latin-1 ist man auf das
+HTML-Dateien bestehen aus reinem Text, in unserem Fall entweder aus Text in der Zeichenkodierung
+ISO 8859-1 (Latin-1) oder UTF-8. Mit Latin-1 ist man auf das
 lateinische Alphabet mit westeuropäischen Sonderzeichen beschränkt – man kann
 im selben Dokument nicht auch griechische, hebräische, arabische oder japanische
 Zeichen darstellen.
-Mit ISO-Latin-15 wurde unter anderem das selten benutzte ¤ (`&#xA4;`) durch das fehlende Euro-Währungszeichen ersetzt, was zeigt, wie eng die Grenzen älterer 8-Bit-Zeichensätze gesteckt waren, wenn neue Zeichen hinzukommen sollten.
-Mit UTF-8 hat man fast alle Zeichen der Welt zur Verfügung. 
-Deswegen sollte man UTF-8 verwenden.
+Mit ISO-Latin-15 wurde unter anderem das selten benutzte ¤ (`&#xA4;`) durch das damals neue 
+Euro-Währungszeichen `€` ersetzt, was zeigt, wie eng die Grenzen älterer 8-Bit-Zeichensätze 
+gesteckt waren, wenn neue Zeichen hinzukommen sollten.
+Mit UTF-8 hat man solche Probleme gelöst und fast alle Zeichen der Welt zur Verfügung. Deswegen 
+sollte man UTF-8 bevorzugen.
 
 ![](images/vscodeutf8.webp)
 
@@ -141,8 +143,8 @@ durchführt, um den Text im vorhandenen Platz optimal darzustellen.
 Attribute
 ---------
 
-Manche Tags können Attribute enthalten. Ein Beispiel ist der Tag `<img>` (von Image) der ein
-Bild  in die Seite einfügt. Die wichtigsten Attribute von
+Manche Tags können Attribute enthalten. Ein Beispiel ist der Tag `<img>` (von Image), der ein
+Bild in die Seite einfügt. Die wichtigsten Attribute von
 `<img>` sind `src` (von Source = Quelle), `alt` (Alternative
 Darstellung, Ersatztext), und `loading`.
 
@@ -156,7 +158,7 @@ Darstellung, Ersatztext), und `loading`.
 Es ist egal, in welcher Reihenfolge Sie die Attribute schreiben.
 
 Der Wert eines Attributes wird in Anführungszeichen geschrieben.
-Wenn man keine Anführungszeichen schreibt (nicht erlauft in XHTML), endet der Wert beim nächsten Leerzeichen
+Wenn man keine Anführungszeichen schreibt (nicht erlaubt in XHTML), endet der Wert beim nächsten Leerzeichen
 oder beim Ende des Tags:
 
 ```html
@@ -179,7 +181,7 @@ Kompatibilität
 --------------
 
 Jeder Browser (egal ob Chrome, Firefox, Safari, Microsoft Internet Explorer, Opera,...) kann
-jedes HTML-Dokument darstellen. Mit jedem Editor (egal ob Notepade, vim, WebStrom, VS Code,... ) kann jedes HTML-Dokument bearbeitet werden.
+jedes HTML-Dokument darstellen. Mit jedem Editor (egal ob Notepade, vim, WebStorm, VS Code,... ) kann jedes HTML-Dokument bearbeitet werden.
 
 So soll das Web funktionieren.
 
@@ -237,28 +239,28 @@ Blockbildende Tags beanspruchen immer einen rechteckigen Bereich bei der Ausgabe
 Tags tun das nicht.
 
 <blockquote style="background-color:#ddd">
-Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
-I am a block level element - p for paragraph.  Ich bin ein blockbildender Tag, nämlich ein Pargraph P. I am a block level element - p for paragraph. <em style="color:crimson">Und ein em
-in der Mitte. And some inline content  right here.</em> Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
+Ich bin ein blockbildender Tag, nämlich ein Paragraph P.
+I am a block level element - p for paragraph.  Ich bin ein blockbildender Tag, nämlich ein Paragraph P. I am a block level element - p for paragraph. <em style="color:crimson">Und ein em
+in der Mitte. And some inline content  right here.</em> Ich bin ein blockbildender Tag, nämlich ein Paragraph P.
 I am a block level element - p for paragraph.
 </blockquote>
 
-<blockquote style="background-color:#ddd">Ich bin ein blockbildender Tag, nämlich ein Pargraph P. I am a block level element - p for paragraph. <em style="color:crimson">Und ein em
-in der Mitte. And some inline content  right here.</em> Ich bin ein blockbildender Tag, nämlich ein Pargraph P.
+<blockquote style="background-color:#ddd">Ich bin ein blockbildender Tag, nämlich ein Paragraph P. I am a block level element - p for paragraph. <em style="color:crimson">Und ein em
+in der Mitte. And some inline content  right here.</em> Ich bin ein blockbildender Tag, nämlich ein Paragraph P.
 I am a block level element - p for paragraph.
 </blockquote>
 
 
-In diesem Beispiel sieht man drei Absätze (blockbildene p-Tags, grau eingefärbt), die
+In diesem Beispiel sieht man drei Absätze (blockbildende p-Tags, grau eingefärbt), die
 jeweils einen em-Tag (inline-tag, rot eingefärbt) enthalten.
 Die inline-Tags werden je nach Platzbedarf umgebrochen und auf mehrere Zeilen verteilt.
 Die blockbildenden Tags bleiben immer Rechtecke.
 
 ### Blockbildende Tags für Text
 
-Der Inhalt einens Absatzes (Paragraph) `p` wird
+Der Inhalt eines Absatzes (Paragraph) `p` wird
 je nach Schriftgröße und vorhandenem Platz neu umgebrochen.
-Der Zeilenumbruch ist also nicht aufgabe des Autors, der Autorin,
+Der Zeilenumbruch ist also nicht Aufgabe des Autors, der Autorin,
 sondern des Webbrowsers.
 
 ***Normaler Fließ-Text***
@@ -342,19 +344,21 @@ Eine <strong>sehr wichtige</strong> Sache     (stark betont, meist fett)
 und eine <em>interessante</em> Sache.         (betont, meist kursiv)
 ```
 
+Physische Tags geben die genaue Darstellung vor und sollten zu Zeiten von XHTML möglichst nicht 
+mehr verwendet werden. Seit HTML5 hat man einigen einst rein funktionalen Elementen einfach eine 
+Bedeutung zugewiesen. In den browsern haben sie aber weiterhin ihre traditionalle Formatierung. 
+Diese können mittels Stylesheets-Regeln geändert werden. Sie werden diese Tag vor allem in alten 
+Dokumenten häufig finden:
 
+***vormals geächtete Tags zur Auszeichnung von Text***
 
-Physische Tags geben die genaue Darstellung vor. Heute werden stattdessen Stylesheets-Regeln
-verwendet, und sollte möglichst nicht mehr verwendet werden. Sie werden
-diese Tag vor allem in „alten“ Dokumenten aber noch finden:
+`<B>`  (bold) war für <b>Fettschrift</b> und steht jetzt für <b>Schlüsselwörter/Produktnamen</b>.                      
+`<I>` (italic) war für <i>Schrägschrift</i> und steht jetzt für <i>Fachbegriffe, Fremdwörter oder Gedanken</i>.                   
 
-***veraltete Tags zum formatieren von Text***
-
-```html
-Eine <b>fette</b> Sache                      (VERALTET!)
-Eine <i>schräge</i> Sache                    (VERALTET!)
-<font face="Arial">Text</font>               (VERALTET!)
-<font color="red">rot</font>                 (VERALTET!)
+***Nicht mehr verwenden ...***
+```
+<font face="Arial">Text</font>   (VERALTET!)
+<font color="red">rot</font>     (VERALTET!)
 ```
 
 Heute verwendet man CSS im `style`-Attribut statt dessen.  Das lernen wir später.
@@ -370,12 +374,12 @@ absolute oder relative URL angeben:
 ***Bilder***
 
 ```html
-<img src="http://www.google.at/intl/de_at/images/logo.svg" alt="Google">
+<img src="https://www.google.at/intl/de_at/images/logo.svg" alt="Google">
 <img src="neu.svg">
 <img src="10prozent.svg" alt="jetzt 10% verbilligt!">
     (mit Ersatztext, weil das Bild wichtige Information enthält)
 <img src="zierleiste.svg" alt="">
-    (ohne Ersatztext, weil das Bild zur zur Dekoration dient)
+    (ohne Ersatztext, weil das Bild zur Dekoration dient)
 <img src="neu.svg" style="float:left;" alt="neu">
     (Bild nach links, Text fließt rechts vorbei)
 ```
@@ -427,7 +431,7 @@ besser oder vergleichbar gut von Browsern unterstützt.
 ![Beispiel für ein animiertes png Bild: Animation](images/example-apng.apng)
 
 
-### jpg, webp, avif
+### JPG, WEBP, AVIF
 
 ![Beispiel für ein jpg Bild: verschiedene Kompression](images/example-jpg.jpg)
 
@@ -441,11 +445,11 @@ setzen wie im linken Drittel des Bildes.
 
 Die Variante "progressive jpg" macht die Wartezeit beim Laden des Bildes bei langsamer Internetverbindung interessanter, indem die Darstellung mit dem Ladefortschritt immer detailierter wird.
 
-Heute ist jpeg nicht mehr relevant, statt dessen werden webp oder avif verwenden.
-Sie haben die gleichen Stärken wie jpg, komprimieren aber noch besser
-und können auch alpha Transparenz und Animation.
+JPEG/JFIF verliert zunehmend an Relevanz. Stattdessen werden WEBP oder AVIF verwendet.
+Sie haben die gleichen Stärken wie JPG, komprimieren aber besser
+und können auch Alpha-Kanal und Animation.
 
-### png
+### PNG
 
 ![Beispiel für ein PNG Bild: Würfel mit Alpha-Transparnz](images/example-png.webp)
 
@@ -560,7 +564,7 @@ Tabellen
 --------
 
 Um eine Tabelle zu erzeugen
-müssen Sie die Tags ´table´, ´tr´ (Table Row = Tabellenhzeile) und ´td´ (Table Data)
+müssen Sie die Tags `table`, `tr` (Table Row = Tabellenhzeile) und `td` (Table Data)
 richtig ineinander verschachteln
 
 ```html
@@ -589,7 +593,7 @@ HTML-Tabellen wurden früher in Webseiten für das Layout der
 Seite verwendet, diese Tabellenlayouts sind noch auf älteren Webseiten zu
 finden.  Dazu noch ein Literaturhinweis:
 
-[http://shouldiusetablesforlayout.com/](http://shouldiusetablesforlayout.com/)
+[http://shouldiusetablesforlayout.com/](https://shouldiusetablesforlayout.com/)
 
 
 Moderne Webseiten werden mit CSS-Layouts gestaltet.
@@ -599,5 +603,5 @@ Heute verwendet man Tabellen wirklich nur noch zur Darstellung von Tabellen.
 Weitere Quellen
 ---------------
 
-* [Characters, Symbols and the Unicode Miracle](http://www.youtube.com/watch?v=MijmeoH9LT4) YouTube Video von Computerphile
+* [Characters, Symbols and the Unicode Miracle](https://www.youtube.com/watch?v=MijmeoH9LT4) YouTube Video von Computerphile
 * [utf-8](https://de.wikipedia.org/wiki/UTF-8) in der deutschen Wikipedia
