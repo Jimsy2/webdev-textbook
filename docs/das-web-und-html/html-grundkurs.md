@@ -234,7 +234,7 @@ Text formatieren
 ----------------
 
 Die in diesem Kapitel gezeigten Tags finden Sie auch
-auf der [Demo Seite](images/text.html).
+auf der [Demo Seite](anhang/text.html).
 
 
 Wir unterscheiden zwischen HTML-Tags die Blöcke definieren, und solchen die das nicht tun,
